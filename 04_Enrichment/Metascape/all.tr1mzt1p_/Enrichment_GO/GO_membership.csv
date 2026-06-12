@@ -1,0 +1,1766 @@
+_MEMBER_MyList,_LogP_MyList,GO,Description,_PATTERN_,_RANK_,GiniIndex
+1,-2,GO:0060828,regulation of canonical Wnt signaling pathway,M1,1,0
+1,-2.5,GO:0006979,response to oxidative stress,M1,1,0
+1,-12,GO:0031348,negative regulation of defense response,M1,1,0
+1,-2.2,GO:1903579,negative regulation of ATP metabolic process,M1,1,0
+1,-2.7,R-HSA-5358351,Signaling by Hedgehog,M1,1,0
+1,-3.6,M213,PID AR NONGENOMIC PATHWAY,M1,1,0
+1,-3.2,GO:2001242,regulation of intrinsic apoptotic signaling pathway,M1,1,0
+1,-7.5,R-HSA-975138,TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation,M1,1,0
+1,-3.1,GO:0043409,negative regulation of MAPK cascade,M1,1,0
+1,-3.8,R-HSA-5607764,CLEC7A (Dectin-1) signaling,M1,1,0
+1,-3,M41,PID ER NONGENOMIC PATHWAY,M1,1,0
+1,-2.3,GO:1990823,response to leukemia inhibitory factor,M1,1,0
+1,-7,hsa04144,Endocytosis,M1,1,0
+1,-3,GO:0002444,myeloid leukocyte mediated immunity,M1,1,0
+1,-3.9,R-HSA-73887,Death Receptor Signaling,M1,1,0
+1,-3.4,R-HSA-5663084,Diseases of carbohydrate metabolism,M1,1,0
+1,-2.8,GO:0045124,regulation of bone resorption,M1,1,0
+1,-3.9,GO:0018212,peptidyl-tyrosine modification,M1,1,0
+1,-2.1,R-HSA-9635486,Infection with Mycobacterium tuberculosis,M1,1,0
+1,-4.2,WP5381,Smith Magenis and Potocki Lupski syndrome copy number variation,M1,1,0
+1,-6.8,WP2003,miR targeted genes in leukocytes,M1,1,0
+1,-4.3,R-HSA-6802946,Signaling by moderate kinase activity BRAF mutants,M1,1,0
+1,-3.7,WP2431,Spinal cord injury,M1,1,0
+1,-3.1,R-HSA-8878159,Transcriptional regulation by RUNX3,M1,1,0
+1,-2.4,GO:0098801,regulation of renal system process,M1,1,0
+1,-4.7,WP5380,5q35 copy number variation,M1,1,0
+1,-3.9,GO:0019725,cellular homeostasis,M1,1,0
+1,-3.5,M198,PID SYNDECAN 1 PATHWAY,M1,1,0
+1,-2.1,GO:0042476,odontogenesis,M1,1,0
+1,-3.9,R-HSA-446353,Cell-extracellular matrix interactions,M1,1,0
+1,-2.2,GO:0006112,energy reserve metabolic process,M1,1,0
+1,-3.8,WP4478,LTF danger signal response pathway,M1,1,0
+1,-5.5,GO:0019884,antigen processing and presentation of exogenous antigen,M1,1,0
+1,-2.6,R-HSA-5626467,RHO GTPases activate IQGAPs,M1,1,0
+1,-2.8,GO:0030003,intracellular monoatomic cation homeostasis,M1,1,0
+1,-7.2,GO:0043068,positive regulation of programmed cell death,M1,1,0
+1,-3.6,R-HSA-1257604,PIP3 activates AKT signaling,M1,1,0
+1,-2,WP268,Notch signaling,M1,1,0
+1,-6.6,GO:0051493,regulation of cytoskeleton organization,M1,1,0
+1,-4.3,R-HSA-9664407,Parasite infection,M1,1,0
+1,-7,GO:0002275,myeloid cell activation involved in immune response,M1,1,0
+1,-2.7,GO:0051048,negative regulation of secretion,M1,1,0
+1,-3.4,R-HSA-9024446,NR1H2 and NR1H3-mediated signaling,M1,1,0
+1,-5.6,hsa04518,Integrin signaling,M1,1,0
+1,-4.2,WP4341,Non genomic actions of 1 25 dihydroxyvitamin D3,M1,1,0
+1,-2.9,GO:1900543,negative regulation of purine nucleotide metabolic process,M1,1,0
+1,-2.5,GO:0044057,regulation of system process,M1,1,0
+1,-3.1,R-HSA-8853884,Transcriptional Regulation by VENTX,M1,1,0
+1,-3.7,GO:0051494,negative regulation of cytoskeleton organization,M1,1,0
+1,-2.2,GO:0002244,hematopoietic progenitor cell differentiation,M1,1,0
+1,-2.3,GO:0051452,intracellular pH reduction,M1,1,0
+1,-2.9,R-HSA-5602498,MyD88 deficiency (TLR2/4),M1,1,0
+1,-2.9,R-HSA-400042,"Adrenaline,noradrenaline inhibits insulin secretion",M1,1,0
+1,-3.2,hsa04668,TNF signaling pathway,M1,1,0
+1,-4.2,WP26,S1P receptor signal transduction,M1,1,0
+1,-13,R-HSA-194315,Signaling by Rho GTPases,M1,1,0
+1,-2.6,GO:0035751,regulation of lysosomal lumen pH,M1,1,0
+1,-6,GO:0031663,lipopolysaccharide-mediated signaling pathway,M1,1,0
+1,-2,GO:0031214,biomineral tissue development,M1,1,0
+1,-2.1,R-HSA-9678108,SARS-CoV-1 Infection,M1,1,0
+1,-2.6,R-HSA-9706019,RHOBTB3 ATPase cycle,M1,1,0
+1,-3.7,GO:0031667,response to nutrient levels,M1,1,0
+1,-2.8,GO:0043032,positive regulation of macrophage activation,M1,1,0
+1,-2.7,GO:2000514,"regulation of CD4-positive, alpha-beta T cell activation",M1,1,0
+1,-3.8,M276,PID FGF PATHWAY,M1,1,0
+1,-4.1,GO:0051603,proteolysis involved in protein catabolic process,M1,1,0
+1,-6.1,GO:0017157,regulation of exocytosis,M1,1,0
+1,-4.9,R-HSA-9833482,PKR-mediated signaling,M1,1,0
+1,-4.8,GO:0110053,regulation of actin filament organization,M1,1,0
+1,-11,GO:1903037,regulation of leukocyte cell-cell adhesion,M1,1,0
+1,-2.9,GO:0045980,negative regulation of nucleotide metabolic process,M1,1,0
+1,-2.2,WP581,EPO receptor signaling,M1,1,0
+1,-4,GO:0070374,positive regulation of ERK1 and ERK2 cascade,M1,1,0
+1,-2.4,GO:0051133,regulation of NK T cell activation,M1,1,0
+1,-3.9,M161,PID IFNG PATHWAY,M1,1,0
+1,-9.6,GO:0002695,negative regulation of leukocyte activation,M1,1,0
+1,-2.4,GO:0090174,organelle membrane fusion,M1,1,0
+1,-2.5,GO:1903829,positive regulation of protein localization,M1,1,0
+1,-4.5,WP5580,HLA C allotypes interactions with KIR on dNK cells,M1,1,0
+1,-3.9,M88,PID CD8 TCR PATHWAY,M1,1,0
+1,-2.8,M175,PID ERBB2 ERBB3 PATHWAY,M1,1,0
+1,-4.8,hsa04611,Platelet activation,M1,1,0
+1,-2.2,GO:0098581,detection of external biotic stimulus,M1,1,0
+1,-6,GO:0002685,regulation of leukocyte migration,M1,1,0
+1,-3.7,hsa04371,Apelin signaling pathway,M1,1,0
+1,-2.6,GO:0043467,regulation of generation of precursor metabolites and energy,M1,1,0
+1,-3.3,R-HSA-202733,Cell surface interactions at the vascular wall,M1,1,0
+1,-4.8,GO:0032930,positive regulation of superoxide anion generation,M1,1,0
+1,-2.8,GO:0006577,amino-acid betaine metabolic process,M1,1,0
+1,-3.9,WP5516,IL23 inhibitors in inflammatory bowel disease,M1,1,0
+1,-3.3,R-HSA-937041,IKK complex recruitment mediated by RIP1,M1,1,0
+1,-2.2,GO:0097400,interleukin-17-mediated signaling pathway,M1,1,0
+1,-6.8,hsa04621,NOD-like receptor signaling pathway,M1,1,0
+1,-3.1,R-HSA-373760,L1CAM interactions,M1,1,0
+1,-2.3,R-HSA-112040,G-protein mediated events,M1,1,0
+1,-3.5,GO:0097530,granulocyte migration,M1,1,0
+1,-2.3,GO:0032693,negative regulation of interleukin-10 production,M1,1,0
+1,-2.6,WP2261,Glioblastoma signaling,M1,1,0
+1,-2.3,GO:0006837,serotonin transport,M1,1,0
+1,-2.4,R-HSA-389977,Post-chaperonin tubulin folding pathway,M1,1,0
+1,-3.9,hsa04726,Serotonergic synapse,M1,1,0
+1,-12,hsa04650,Natural killer cell mediated cytotoxicity,M1,1,0
+1,-6.4,GO:0008064,regulation of actin polymerization or depolymerization,M1,1,0
+1,-2.6,GO:0070527,platelet aggregation,M1,1,0
+1,-4.2,hsa05235,PD-L1 expression and PD-1 checkpoint pathway in cancer,M1,1,0
+1,-12,GO:0002252,immune effector process,M1,1,0
+1,-2.6,R-HSA-901032,ER Quality Control Compartment (ERQC),M1,1,0
+1,-4.3,GO:0032733,positive regulation of interleukin-10 production,M1,1,0
+1,-2.6,WP4961,STING pathway in Kawasaki like disease and COVID 19,M1,1,0
+1,-3.5,GO:0071214,cellular response to abiotic stimulus,M1,1,0
+1,-3.3,GO:0001558,regulation of cell growth,M1,1,0
+1,-4.1,GO:0072524,pyridine-containing compound metabolic process,M1,1,0
+1,-2.2,GO:0051169,nuclear transport,M1,1,0
+1,-3.6,M63,PID AVB3 OPN PATHWAY,M1,1,0
+1,-2.2,R-HSA-174490,Membrane binding and targetting of GAG proteins,M1,1,0
+1,-2.1,GO:0070141,response to UV-A,M1,1,0
+1,-3.7,R-HSA-5689603,UCH proteinases,M1,1,0
+1,-12,GO:0032103,positive regulation of response to external stimulus,M1,1,0
+1,-2,WP4155,Endometrial cancer,M1,1,0
+1,-4,GO:0055082,intracellular chemical homeostasis,M1,1,0
+1,-3.9,GO:0010324,membrane invagination,M1,1,0
+1,-2.2,R-HSA-3371497,HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand,M1,1,0
+1,-2.5,hsa04064,NF-kappa B signaling pathway,M1,1,0
+1,-2.9,GO:0032088,negative regulation of NF-kappaB transcription factor activity,M1,1,0
+1,-2,GO:0042886,amide transport,M1,1,0
+1,-2.4,GO:0032232,negative regulation of actin filament bundle assembly,M1,1,0
+1,-3.1,M36,PID IL27 PATHWAY,M1,1,0
+1,-3.4,R-HSA-449836,Other interleukin signaling,M1,1,0
+1,-3.8,GO:0002220,innate immune response activating cell surface receptor signaling pathway,M1,1,0
+1,-5.6,hsa05203,Viral carcinogenesis,M1,1,0
+1,-3.4,GO:0042304,regulation of fatty acid biosynthetic process,M1,1,0
+1,-14,GO:0051249,regulation of lymphocyte activation,M1,1,0
+1,-2.1,R-HSA-3769402,Deactivation of the beta-catenin transactivating complex,M1,1,0
+1,-2.3,GO:0010543,regulation of platelet activation,M1,1,0
+1,-2.7,GO:0031346,positive regulation of cell projection organization,M1,1,0
+1,-2,R-HSA-389948,Co-inhibition by PD-1,M1,1,0
+1,-5.8,R-HSA-909733,Interferon alpha/beta signaling,M1,1,0
+1,-2.7,GO:0006959,humoral immune response,M1,1,0
+1,-2.5,WP2005,miR targeted genes in muscle cell,M1,1,0
+1,-2.1,GO:0016042,lipid catabolic process,M1,1,0
+1,-12,GO:0050727,regulation of inflammatory response,M1,1,0
+1,-2.8,R-HSA-9636383,Prevention of phagosomal-lysosomal fusion,M1,1,0
+1,-2.6,GO:0034142,toll-like receptor 4 signaling pathway,M1,1,0
+1,-2.7,GO:0030217,T cell differentiation,M1,1,0
+1,-2.4,GO:0050801,monoatomic ion homeostasis,M1,1,0
+1,-2.5,GO:0046330,positive regulation of JNK cascade,M1,1,0
+1,-2.4,GO:0006470,protein dephosphorylation,M1,1,0
+1,-2.7,GO:0032940,secretion by cell,M1,1,0
+1,-2.3,GO:0045937,positive regulation of phosphate metabolic process,M1,1,0
+1,-5.9,GO:0007040,lysosome organization,M1,1,0
+1,-3,GO:0030851,granulocyte differentiation,M1,1,0
+1,-3,GO:2000401,regulation of lymphocyte migration,M1,1,0
+1,-2.4,GO:0070942,neutrophil mediated cytotoxicity,M1,1,0
+1,-2.4,GO:0003417,growth plate cartilage development,M1,1,0
+1,-2.3,R-HSA-168643,"Nucleotide-binding domain, leucine rich repeat containing receptor (NLR) signaling pathways",M1,1,0
+1,-5.1,GO:0032740,positive regulation of interleukin-17 production,M1,1,0
+1,-8.5,GO:0002832,negative regulation of response to biotic stimulus,M1,1,0
+1,-3.9,R-HSA-6802952,Signaling by BRAF and RAF1 fusions,M1,1,0
+1,-2.8,GO:0014743,regulation of muscle hypertrophy,M1,1,0
+1,-12,GO:0032102,negative regulation of response to external stimulus,M1,1,0
+1,-6.8,hsa05145,Toxoplasmosis,M1,1,0
+1,-3.2,R-HSA-9013407,RHOH GTPase cycle,M1,1,0
+1,-3.3,GO:0032651,regulation of interleukin-1 beta production,M1,1,0
+1,-3.7,GO:0019883,antigen processing and presentation of endogenous antigen,M1,1,0
+1,-3.9,R-HSA-2559583,Cellular Senescence,M1,1,0
+1,-2.1,R-HSA-389957,Prefoldin mediated transfer of substrate  to CCT/TriC,M1,1,0
+1,-6,M186,PID PDGFRB PATHWAY,M1,1,0
+1,-2.4,GO:0070555,response to interleukin-1,M1,1,0
+1,-4.4,GO:0002347,response to tumor cell,M1,1,0
+1,-11,GO:0050670,regulation of lymphocyte proliferation,M1,1,0
+1,-3.2,WP49,IL2 signaling,M1,1,0
+1,-2.2,GO:1903306,negative regulation of regulated secretory pathway,M1,1,0
+1,-2.1,GO:0062013,positive regulation of small molecule metabolic process,M1,1,0
+1,-3.4,GO:0071402,cellular response to lipoprotein particle stimulus,M1,1,0
+1,-7.5,GO:0070664,negative regulation of leukocyte proliferation,M1,1,0
+1,-3.2,hsa04720,Long-term potentiation,M1,1,0
+1,-3.6,GO:0040013,negative regulation of locomotion,M1,1,0
+1,-5.5,GO:0007266,Rho protein signal transduction,M1,1,0
+1,-2,GO:1902115,regulation of organelle assembly,M1,1,0
+1,-3.7,GO:0050864,regulation of B cell activation,M1,1,0
+1,-5.5,WP382,MAPK signaling,M1,1,0
+1,-2.7,GO:0043370,"regulation of CD4-positive, alpha-beta T cell differentiation",M1,1,0
+1,-4.8,R-HSA-163685,Integration of energy metabolism,M1,1,0
+1,-5.9,GO:0000902,cell morphogenesis,M1,1,0
+1,-7,GO:0050868,negative regulation of T cell activation,M1,1,0
+1,-2.2,GO:0039531,regulation of cytoplasmic pattern recognition receptor signaling pathway,M1,1,0
+1,-9.2,GO:0050777,negative regulation of immune response,M1,1,0
+1,-3.8,M153,PID P75 NTR PATHWAY,M1,1,0
+1,-2.7,hsa04713,Circadian entrainment,M1,1,0
+1,-2.6,R-HSA-500657,Presynaptic function of Kainate receptors,M1,1,0
+1,-6.3,WP2380,Brain derived neurotrophic factor BDNF signaling,M1,1,0
+1,-2.1,R-HSA-983712,Ion channel transport,M1,1,0
+1,-3.8,R-HSA-69275,G2/M Transition,M1,1,0
+1,-5.2,GO:0002711,positive regulation of T cell mediated immunity,M1,1,0
+1,-3.4,hsa04072,Phospholipase D signaling pathway,M1,1,0
+1,-6.2,R-HSA-877300,Interferon gamma signaling,M1,1,0
+1,-5.6,GO:0040017,positive regulation of locomotion,M1,1,0
+1,-3.1,GO:0034377,plasma lipoprotein particle assembly,M1,1,0
+1,-3.9,GO:0030225,macrophage differentiation,M1,1,0
+1,-3.6,R-HSA-8876198,RAB GEFs exchange GTP for GDP on RABs,M1,1,0
+1,-15,GO:0050778,positive regulation of immune response,M1,1,0
+1,-3.1,GO:0070426,"positive regulation of nucleotide-binding domain, leucine rich repeat containing receptor signaling pathway",M1,1,0
+1,-2.3,GO:0062197,cellular response to chemical stress,M1,1,0
+1,-2.4,GO:0030042,actin filament depolymerization,M1,1,0
+1,-2.7,GO:2000785,regulation of autophagosome assembly,M1,1,0
+1,-9,WP4217,Ebola virus infection in host,M1,1,0
+1,-3.3,GO:0120161,regulation of cold-induced thermogenesis,M1,1,0
+1,-3.1,GO:0007035,vacuolar acidification,M1,1,0
+1,-4,GO:0051851,host-mediated perturbation of symbiont process,M1,1,0
+1,-6.3,GO:1901222,regulation of non-canonical NF-kappaB signal transduction,M1,1,0
+1,-2.3,GO:1902337,regulation of apoptotic process involved in morphogenesis,M1,1,0
+1,-2.8,hsa01230,Biosynthesis of amino acids,M1,1,0
+1,-5.2,GO:0002260,lymphocyte homeostasis,M1,1,0
+1,-3.1,R-HSA-5689896,Ovarian tumor domain proteases,M1,1,0
+1,-13,GO:0022407,regulation of cell-cell adhesion,M1,1,0
+1,-3.3,M92,PID ANGIOPOIETIN RECEPTOR PATHWAY,M1,1,0
+1,-2.2,WP5503,Albuterol and budesonide therapy for asthma,M1,1,0
+1,-3.6,GO:0050804,modulation of chemical synaptic transmission,M1,1,0
+1,-4.4,GO:0046890,regulation of lipid biosynthetic process,M1,1,0
+1,-2.4,GO:0006890,"retrograde vesicle-mediated transport, Golgi to endoplasmic reticulum",M1,1,0
+1,-10,GO:0030099,myeloid cell differentiation,M1,1,0
+1,-2.7,WP3858,Toll like receptor signaling related to MyD88,M1,1,0
+1,-2,GO:0009154,purine ribonucleotide catabolic process,M1,1,0
+1,-3.9,R-HSA-8852276,The role of GTSE1 in G2/M progression after G2 checkpoint,M1,1,0
+1,-2.6,GO:0062208,positive regulation of pattern recognition receptor signaling pathway,M1,1,0
+1,-2.3,CORUM:2639,HES1 promoter-Notch enhancer complex,M1,1,0
+1,-2.1,GO:1903533,regulation of protein targeting,M1,1,0
+1,-6.7,WP2112,IL17 signaling,M1,1,0
+1,-2.5,GO:0046395,carboxylic acid catabolic process,M1,1,0
+1,-4.9,hsa04148,Efferocytosis,M1,1,0
+1,-2.8,GO:0036293,response to decreased oxygen levels,M1,1,0
+1,-3.3,M264,PID TOLL ENDOGENOUS PATHWAY,M1,1,0
+1,-2.2,GO:1904748,regulation of apoptotic process involved in development,M1,1,0
+1,-3.2,hsa05321,Inflammatory bowel disease,M1,1,0
+1,-2.5,GO:0046032,ADP catabolic process,M1,1,0
+1,-3.4,GO:0140352,export from cell,M1,1,0
+1,-4.6,R-HSA-9694516,SARS-CoV-2 Infection,M1,1,0
+1,-2.8,R-HSA-3858494,Beta-catenin independent WNT signaling,M1,1,0
+1,-2.5,GO:0070391,response to lipoteichoic acid,M1,1,0
+1,-2.6,GO:0043502,regulation of muscle adaptation,M1,1,0
+1,-2.2,M32,PID HDAC CLASSIII PATHWAY,M1,1,0
+1,-4.7,GO:0002824,positive regulation of adaptive immune response based on somatic recombination of immune receptors built from immunoglobulin superfamily domains,M1,1,0
+1,-2.6,GO:0033500,carbohydrate homeostasis,M1,1,0
+1,-5.6,WP2324,AGE RAGE pathway,M1,1,0
+1,-3.4,GO:0045596,negative regulation of cell differentiation,M1,1,0
+1,-7.7,GO:0071216,cellular response to biotic stimulus,M1,1,0
+1,-2.1,R-HSA-9646399,Aggrephagy,M1,1,0
+1,-2.1,WP4565,Neural crest cell migration in cancer,M1,1,0
+1,-2.2,WP2636,Common pathways underlying drug addiction,M1,1,0
+1,-3.1,GO:0006631,fatty acid metabolic process,M1,1,0
+1,-5.3,GO:0032653,regulation of interleukin-10 production,M1,1,0
+1,-3.5,GO:0042552,myelination,M1,1,0
+1,-4.9,GO:0010721,negative regulation of cell development,M1,1,0
+1,-2.5,GO:0021700,developmental maturation,M1,1,0
+1,-3.7,R-HSA-195253,Degradation of beta-catenin by the destruction complex,M1,1,0
+1,-3.4,R-HSA-422356,Regulation of insulin secretion,M1,1,0
+1,-2.5,GO:0050873,brown fat cell differentiation,M1,1,0
+1,-4.6,hsa04022,cGMP-PKG signaling pathway,M1,1,0
+1,-2.1,GO:0048545,response to steroid hormone,M1,1,0
+1,-2.2,R-HSA-114508,Effects of PIP2 hydrolysis,M1,1,0
+1,-5.3,GO:0002702,positive regulation of production of molecular mediator of immune response,M1,1,0
+1,-5.6,R-HSA-194138,Signaling by VEGF,M1,1,0
+1,-2.7,GO:0006066,alcohol metabolic process,M1,1,0
+1,-2.4,R-HSA-400685,Sema4D in semaphorin signaling,M1,1,0
+1,-7.5,R-HSA-168179,Toll Like Receptor TLR1:TLR2 Cascade,M1,1,0
+1,-6.2,GO:0043123,positive regulation of canonical NF-kappaB signal transduction,M1,1,0
+1,-4.2,WP437,EGF EGFR signaling,M1,1,0
+1,-3,R-HSA-975163,IRAK2 mediated activation of TAK1 complex upon TLR7/8 or 9 stimulation,M1,1,0
+1,-2.4,GO:0045017,glycerolipid biosynthetic process,M1,1,0
+1,-2.7,hsa05016,Huntington disease,M1,1,0
+1,-2.1,GO:2000008,regulation of protein localization to cell surface,M1,1,0
+1,-2.4,hsa04382,Cornified envelope formation,M1,1,0
+1,-4,GO:0071963,establishment or maintenance of cell polarity regulating cell shape,M1,1,0
+1,-4.8,hsa05418,Fluid shear stress and atherosclerosis,M1,1,0
+1,-4.1,R-HSA-9020933,Interleukin-23 signaling,M1,1,0
+1,-4.2,WP5055,Burn wound healing,M1,1,0
+1,-4.8,GO:0002443,leukocyte mediated immunity,M1,1,0
+1,-3.5,R-HSA-111885,Opioid Signalling,M1,1,0
+1,-2.5,GO:0007030,Golgi organization,M1,1,0
+1,-13,GO:0030036,actin cytoskeleton organization,M1,1,0
+1,-2.8,GO:0034727,piecemeal microautophagy of the nucleus,M1,1,0
+1,-4.9,WP289,Myometrial relaxation and contraction pathways,M1,1,0
+1,-3.5,R-HSA-6811442,Intra-Golgi and retrograde Golgi-to-ER traffic,M1,1,0
+1,-2,R-HSA-8863795,Downregulation of ERBB2 signaling,M1,1,0
+1,-3.7,GO:2000379,positive regulation of reactive oxygen species metabolic process,M1,1,0
+1,-3.3,GO:0071677,positive regulation of mononuclear cell migration,M1,1,0
+1,-2.6,WP2637,Interleukin 1 IL 1 structural pathway,M1,1,0
+1,-2.4,R-HSA-8964043,Plasma lipoprotein clearance,M1,1,0
+1,-2.4,WP5609,Inhibitors of metabolism in melanoma therapy,M1,1,0
+1,-4.2,GO:0001818,negative regulation of cytokine production,M1,1,0
+1,-3.2,GO:0050792,regulation of viral process,M1,1,0
+1,-3.4,GO:0055086,nucleobase-containing small molecule metabolic process,M1,1,0
+1,-2.3,WP1434,Osteopontin signaling,M1,1,0
+1,-7.2,R-HSA-9824443,Parasitic Infection Pathways,M1,1,0
+1,-2.2,GO:0045815,transcription initiation-coupled chromatin remodeling,M1,1,0
+1,-3.9,GO:0032480,negative regulation of type I interferon production,M1,1,0
+1,-2.9,WP5353,Macrophage stimulating protein MSP signaling,M1,1,0
+1,-3.3,GO:0045765,regulation of angiogenesis,M1,1,0
+1,-6.4,GO:0043065,positive regulation of apoptotic process,M1,1,0
+1,-2.1,R-HSA-9824878,"Regulation of TBK1, IKKε (IKBKE)-mediated activation of IRF3, IRF7",M1,1,0
+1,-3.7,GO:0016197,endosomal transport,M1,1,0
+1,-6.3,GO:0002478,antigen processing and presentation of exogenous peptide antigen,M1,1,0
+1,-2.1,GO:0046394,carboxylic acid biosynthetic process,M1,1,0
+1,-2.2,WP5145,COVID 19 structural coverage map,M1,1,0
+1,-6.2,GO:0032535,regulation of cellular component size,M1,1,0
+1,-4.4,WP2572,Primary focal segmental glomerulosclerosis FSGS,M1,1,0
+1,-2.3,GO:0019915,lipid storage,M1,1,0
+1,-2.6,M219,PID HEDGEHOG GLI PATHWAY,M1,1,0
+1,-2.5,GO:1903317,regulation of protein maturation,M1,1,0
+1,-2.8,R-HSA-2142753,Arachidonate metabolism,M1,1,0
+1,-7.2,GO:0036230,granulocyte activation,M1,1,0
+1,-3.9,GO:2001235,positive regulation of apoptotic signaling pathway,M1,1,0
+1,-4.2,hsa04540,Gap junction,M1,1,0
+1,-2.2,GO:0046322,negative regulation of fatty acid oxidation,M1,1,0
+1,-2.6,WP4496,Signal transduction through IL1R,M1,1,0
+1,-11,hsa04612,Antigen processing and presentation,M1,1,0
+1,-2.4,R-HSA-8984722,Interleukin-35 Signalling,M1,1,0
+1,-3,R-HSA-199992,trans-Golgi Network Vesicle Budding,M1,1,0
+1,-10,GO:0002822,regulation of adaptive immune response based on somatic recombination of immune receptors built from immunoglobulin superfamily domains,M1,1,0
+1,-3,GO:0010875,positive regulation of cholesterol efflux,M1,1,0
+1,-6.4,R-HSA-6785807,Interleukin-4 and Interleukin-13 signaling,M1,1,0
+1,-2,R-HSA-74752,Signaling by Insulin receptor,M1,1,0
+1,-5,GO:0048871,multicellular organismal-level homeostasis,M1,1,0
+1,-2.1,GO:0090594,inflammatory response to wounding,M1,1,0
+1,-2.3,WP5171,Leukotriene metabolic pathway,M1,1,0
+1,-2.1,GO:0014004,microglia differentiation,M1,1,0
+1,-2.4,GO:0030220,platelet formation,M1,1,0
+1,-3.3,GO:0002486,"antigen processing and presentation of endogenous peptide antigen via MHC class I via ER pathway, TAP-independent",M1,1,0
+1,-3.4,GO:0014037,Schwann cell differentiation,M1,1,0
+1,-5.7,GO:0032956,regulation of actin cytoskeleton organization,M1,1,0
+1,-11,GO:0001819,positive regulation of cytokine production,M1,1,0
+1,-3.1,R-HSA-901042,Calnexin/calreticulin cycle,M1,1,0
+1,-3,M164,PID ERBB1 DOWNSTREAM PATHWAY,M1,1,0
+1,-5.2,GO:0045619,regulation of lymphocyte differentiation,M1,1,0
+1,-6.9,hsa04530,Tight junction,M1,1,0
+1,-2.1,GO:0006067,ethanol metabolic process,M1,1,0
+1,-2.2,R-HSA-174824,"Plasma lipoprotein assembly, remodeling, and clearance",M1,1,0
+1,-8,GO:0022408,negative regulation of cell-cell adhesion,M1,1,0
+1,-6,GO:0030335,positive regulation of cell migration,M1,1,0
+1,-3,GO:0045687,positive regulation of glial cell differentiation,M1,1,0
+1,-4.3,R-HSA-6802955,Paradoxical activation of RAF signaling by kinase inactive BRAF,M1,1,0
+1,-2.3,GO:0048661,positive regulation of smooth muscle cell proliferation,M1,1,0
+1,-2.3,GO:0042088,T-helper 1 type immune response,M1,1,0
+1,-2.4,GO:0044804,nucleophagy,M1,1,0
+1,-3.9,GO:2000377,regulation of reactive oxygen species metabolic process,M1,1,0
+1,-2.8,GO:0002449,lymphocyte mediated immunity,M1,1,0
+1,-2.4,GO:0006888,endoplasmic reticulum to Golgi vesicle-mediated transport,M1,1,0
+1,-6.5,WP2059,Alzheimer 39 s disease and miRNA effects,M1,1,0
+1,-2.4,GO:0061615,glycolytic process through fructose-6-phosphate,M1,1,0
+1,-2.7,GO:0014003,oligodendrocyte development,M1,1,0
+1,-2.1,GO:0015980,energy derivation by oxidation of organic compounds,M1,1,0
+1,-4.4,R-HSA-1236973,Cross-presentation of particulate exogenous antigens (phagosomes),M1,1,0
+1,-2.7,GO:0032371,regulation of sterol transport,M1,1,0
+1,-4,GO:0050766,positive regulation of phagocytosis,M1,1,0
+1,-3.6,R-HSA-445989,TAK1-dependent IKK and NF-kappa-B activation,M1,1,0
+1,-7.4,GO:0097435,supramolecular fiber organization,M1,1,0
+1,-3,WP615,Senescence and autophagy in cancer,M1,1,0
+1,-4,GO:0045807,positive regulation of endocytosis,M1,1,0
+1,-2.5,GO:1903307,positive regulation of regulated secretory pathway,M1,1,0
+1,-2.6,GO:0048771,tissue remodeling,M1,1,0
+1,-3.8,GO:0043632,modification-dependent macromolecule catabolic process,M1,1,0
+1,-16,GO:0006954,inflammatory response,M1,1,0
+1,-2.3,R-HSA-166520,Signaling by NTRKs,M1,1,0
+1,-2.6,M199,PID P38 MK2 PATHWAY,M1,1,0
+1,-3.6,hsa04625,C-type lectin receptor signaling pathway,M1,1,0
+1,-4.1,GO:0032731,positive regulation of interleukin-1 beta production,M1,1,0
+1,-2.4,GO:0032673,regulation of interleukin-4 production,M1,1,0
+1,-2.2,GO:0015803,branched-chain amino acid transport,M1,1,0
+1,-5.6,GO:0090066,regulation of anatomical structure size,M1,1,0
+1,-2.2,GO:0051656,establishment of organelle localization,M1,1,0
+1,-2.2,GO:0009595,detection of biotic stimulus,M1,1,0
+1,-2.2,R-HSA-442755,Activation of NMDA receptors and postsynaptic events,M1,1,0
+1,-3,R-HSA-5674135,MAP2K and MAPK activation,M1,1,0
+1,-6,R-HSA-114608,Platelet degranulation,M1,1,0
+1,-2.7,R-HSA-9680350,Signaling by CSF1 (M-CSF) in myeloid cells,M1,1,0
+1,-4.9,R-HSA-390466,Chaperonin-mediated protein folding,M1,1,0
+1,-7.9,GO:0043408,regulation of MAPK cascade,M1,1,0
+1,-3.4,R-HSA-9860931,Response of endothelial cells to shear stress,M1,1,0
+1,-3.7,GO:0051090,regulation of DNA-binding transcription factor activity,M1,1,0
+1,-2,hsa04660,T cell receptor signaling pathway,M1,1,0
+1,-2.6,GO:1901186,positive regulation of ERBB signaling pathway,M1,1,0
+1,-4.4,GO:2001186,"negative regulation of CD8-positive, alpha-beta T cell activation",M1,1,0
+1,-2.7,GO:0042632,cholesterol homeostasis,M1,1,0
+1,-3.1,GO:0010638,positive regulation of organelle organization,M1,1,0
+1,-2.9,R-HSA-9732724,IFNG signaling activates MAPKs,M1,1,0
+1,-3.3,GO:0097186,amelogenesis,M1,1,0
+1,-2.2,R-HSA-2894862,Constitutive Signaling by NOTCH1 HD+PEST Domain Mutants,M1,1,0
+1,-8.7,GO:0006909,phagocytosis,M1,1,0
+1,-2.9,GO:0001892,embryonic placenta development,M1,1,0
+1,-2.6,R-HSA-5621575,CD209 (DC-SIGN) signaling,M1,1,0
+1,-3,GO:1902895,positive regulation of miRNA transcription,M1,1,0
+1,-2.1,GO:0034138,toll-like receptor 3 signaling pathway,M1,1,0
+1,-4.6,R-HSA-372790,Signaling by GPCR,M1,1,0
+1,-3.6,GO:0001906,cell killing,M1,1,0
+1,-2.3,R-HSA-201681,TCF dependent signaling in response to WNT,M1,1,0
+1,-8.4,GO:0016050,vesicle organization,M1,1,0
+1,-3.5,M12,PID RHOA PATHWAY,M1,1,0
+1,-2.2,GO:0036503,ERAD pathway,M1,1,0
+1,-2.7,GO:0098543,detection of other organism,M1,1,0
+1,-4.9,WP5373,Osteoarthritic chondrocyte hypertrophy,M1,1,0
+1,-2.5,R-HSA-532668,N-glycan trimming in the ER and Calnexin/Calreticulin cycle,M1,1,0
+1,-3.8,GO:0046889,positive regulation of lipid biosynthetic process,M1,1,0
+1,-18,GO:0002768,immune response-regulating cell surface receptor signaling pathway,M1,1,0
+1,-2.3,WP4628,Aerobic glycolysis augmented,M1,1,0
+1,-2.4,GO:0052547,regulation of peptidase activity,M1,1,0
+1,-5.2,GO:1903708,positive regulation of hemopoiesis,M1,1,0
+1,-2.5,GO:0071357,cellular response to type I interferon,M1,1,0
+1,-2.2,GO:0044314,protein K27-linked ubiquitination,M1,1,0
+1,-3.5,M71,PID ILK PATHWAY,M1,1,0
+1,-4,WP5426,HDAC6 interactions in the central nervous system,M1,1,0
+1,-5.6,GO:0002704,negative regulation of leukocyte mediated immunity,M1,1,0
+1,-2.4,R-HSA-9734009,Defective Intrinsic Pathway for Apoptosis,M1,1,0
+1,-8,GO:0050672,negative regulation of lymphocyte proliferation,M1,1,0
+1,-2.9,M12771,SA PTEN PATHWAY,M1,1,0
+1,-5.7,GO:0042330,taxis,M1,1,0
+1,-3.3,WP2035,Follicle stimulating hormone FSH signaling,M1,1,0
+1,-3,GO:0001838,embryonic epithelial tube formation,M1,1,0
+1,-3.9,GO:0015695,organic cation transport,M1,1,0
+1,-4.5,R-HSA-5260271,Diseases of Immune System,M1,1,0
+1,-4.8,GO:0032787,monocarboxylic acid metabolic process,M1,1,0
+1,-3,WP5474,Catabolism of skeletal muscle in cachexia,M1,1,0
+1,-16,GO:0045321,leukocyte activation,M1,1,0
+1,-4.1,GO:0018108,peptidyl-tyrosine phosphorylation,M1,1,0
+1,-4.6,WP134,Pentose phosphate metabolism,M1,1,0
+1,-2.1,M58,PID AR PATHWAY,M1,1,0
+1,-3.1,M229,PID P38 ALPHA BETA DOWNSTREAM PATHWAY,M1,1,0
+1,-8.3,GO:0002705,positive regulation of leukocyte mediated immunity,M1,1,0
+1,-2.3,GO:2000114,regulation of establishment of cell polarity,M1,1,0
+1,-3.8,hsa05162,Measles,M1,1,0
+1,-6.8,R-HSA-556833,Metabolism of lipids,M1,1,0
+1,-3,R-HSA-1474244,Extracellular matrix organization,M1,1,0
+1,-10,GO:0002819,regulation of adaptive immune response,M1,1,0
+1,-7.3,GO:1901136,carbohydrate derivative catabolic process,M1,1,0
+1,-3.9,GO:0046496,nicotinamide nucleotide metabolic process,M1,1,0
+1,-3.5,hsa04659,Th17 cell differentiation,M1,1,0
+1,-2.7,hsa01200,Carbon metabolism,M1,1,0
+1,-2.1,GO:0050832,defense response to fungus,M1,1,0
+1,-5,GO:0009615,response to virus,M1,1,0
+1,-2.5,GO:0050921,positive regulation of chemotaxis,M1,1,0
+1,-5.1,GO:0002821,positive regulation of adaptive immune response,M1,1,0
+1,-2.4,GO:0031647,regulation of protein stability,M1,1,0
+1,-2.4,R-HSA-6811436,COPI-independent Golgi-to-ER retrograde traffic,M1,1,0
+1,-4.3,WP5098,T cell activation SARS CoV 2,M1,1,0
+1,-3.3,GO:0015849,organic acid transport,M1,1,0
+1,-2.1,GO:0032720,negative regulation of tumor necrosis factor production,M1,1,0
+1,-2.2,GO:0043243,positive regulation of protein-containing complex disassembly,M1,1,0
+1,-2.2,GO:0042267,natural killer cell mediated cytotoxicity,M1,1,0
+1,-3.3,GO:0007409,axonogenesis,M1,1,0
+1,-6.1,hsa04010,MAPK signaling pathway,M1,1,0
+1,-2.9,WP4815,Glycosaminoglycan degradation,M1,1,0
+1,-6.9,R-HSA-168898,Toll-like Receptor Cascades,M1,1,0
+1,-2.2,GO:0009191,ribonucleoside diphosphate catabolic process,M1,1,0
+1,-2.8,GO:0033631,cell-cell adhesion mediated by integrin,M1,1,0
+1,-3.5,WP5401,7q11 23 distal copy number variation,M1,1,0
+1,-9.1,WP3937,Microglia pathogen phagocytosis pathway,M1,1,0
+1,-17,GO:0001775,cell activation,M1,1,0
+1,-6.3,hsa04140,Autophagy - animal,M1,1,0
+1,-7.6,GO:0071346,cellular response to type II interferon,M1,1,0
+1,-2.7,R-HSA-2122948,Activated NOTCH1 Transmits Signal to the Nucleus,M1,1,0
+1,-3.7,R-HSA-2142691,Synthesis of Leukotrienes (LT) and Eoxins (EX),M1,1,0
+1,-7.8,R-HSA-9711123,Cellular response to chemical stress,M1,1,0
+1,-9.5,GO:1903039,positive regulation of leukocyte cell-cell adhesion,M1,1,0
+1,-6.2,GO:0071396,cellular response to lipid,M1,1,0
+1,-6.1,GO:0002886,regulation of myeloid leukocyte mediated immunity,M1,1,0
+1,-3.4,R-HSA-450302,activated TAK1 mediates p38 MAPK activation,M1,1,0
+1,-2.9,WP4879,Overlap between signal transduction pathways contributing to LMNA laminopathies,M1,1,0
+1,-2.2,WP2032,Thyroid stimulating hormone TSH signaling,M1,1,0
+1,-2.2,R-HSA-200425,Carnitine shuttle,M1,1,0
+1,-5.4,GO:0030041,actin filament polymerization,M1,1,0
+1,-3,WP4172,PI3K Akt signaling,M1,1,0
+1,-3.2,GO:1900017,positive regulation of cytokine production involved in inflammatory response,M1,1,0
+1,-11,GO:0070663,regulation of leukocyte proliferation,M1,1,0
+1,-2.3,R-HSA-382556,ABC-family proteins mediated transport,M1,1,0
+1,-7.3,GO:0051259,protein complex oligomerization,M1,1,0
+1,-18,GO:0002767,immune response-inhibiting cell surface receptor signaling pathway,M1,1,0
+1,-2.4,GO:0009755,hormone-mediated signaling pathway,M1,1,0
+1,-7.6,GO:0032496,response to lipopolysaccharide,M1,1,0
+1,-3.8,hsa04261,Adrenergic signaling in cardiomyocytes,M1,1,0
+1,-2.3,GO:0060562,epithelial tube morphogenesis,M1,1,0
+1,-2.7,R-HSA-397795,G-protein beta:gamma signalling,M1,1,0
+1,-4.8,hsa05200,Pathways in cancer,M1,1,0
+1,-4.5,GO:0045580,regulation of T cell differentiation,M1,1,0
+1,-3,GO:0032642,regulation of chemokine production,M1,1,0
+1,-2.6,GO:0010639,negative regulation of organelle organization,M1,1,0
+1,-6.6,R-HSA-5668599,RHO GTPases Activate NADPH Oxidases,M1,1,0
+1,-2.6,WP5202,Alstrom syndrome,M1,1,0
+1,-3.2,WP5501,GNAQ p R183Q drives capillary malformation,M1,1,0
+1,-2.8,hsa05220,Chronic myeloid leukemia,M1,1,0
+1,-4.7,GO:0060333,type II interferon-mediated signaling pathway,M1,1,0
+1,-2.8,R-HSA-380320,Recruitment of NuMA to mitotic centrosomes,M1,1,0
+1,-3.1,GO:0046836,glycolipid transport,M1,1,0
+1,-3.9,GO:1902106,negative regulation of leukocyte differentiation,M1,1,0
+1,-3.3,R-HSA-6802948,Signaling by high-kinase activity BRAF mutants,M1,1,0
+1,-2.1,R-HSA-5362768,Hh mutants are degraded by ERAD,M1,1,0
+1,-10,GO:0007015,actin filament organization,M1,1,0
+1,-3,GO:0051043,regulation of membrane protein ectodomain proteolysis,M1,1,0
+1,-2.4,hsa05143,African trypanosomiasis,M1,1,0
+1,-2.6,GO:0070432,regulation of nucleotide-binding oligomerization domain containing 2 signaling pathway,M1,1,0
+1,-5.1,R-HSA-9758274,Regulation of NF-kappa B signaling,M1,1,0
+1,-2.1,R-HSA-451927,Interleukin-2 family signaling,M1,1,0
+1,-19,R-HSA-449147,Signaling by Interleukins,M1,1,0
+1,-7.1,GO:0016310,phosphorylation,M1,1,0
+1,-3.4,GO:0051156,glucose 6-phosphate metabolic process,M1,1,0
+1,-6.8,GO:0071219,cellular response to molecule of bacterial origin,M1,1,0
+1,-13,GO:0061919,process utilizing autophagic mechanism,M1,1,0
+1,-2.7,GO:0042475,odontogenesis of dentin-containing tooth,M1,1,0
+1,-2.6,GO:0002679,respiratory burst involved in defense response,M1,1,0
+1,-2.3,GO:0009137,purine nucleoside diphosphate catabolic process,M1,1,0
+1,-2,GO:0044089,positive regulation of cellular component biogenesis,M1,1,0
+1,-2.5,R-HSA-9839383,TGFBR3 PTM regulation,M1,1,0
+1,-3.7,GO:0006511,ubiquitin-dependent protein catabolic process,M1,1,0
+1,-2.1,M11736,SA MMP CYTOKINE CONNECTION,M1,1,0
+1,-5.9,GO:2000147,positive regulation of cell motility,M1,1,0
+1,-7,R-HSA-9013149,RAC1 GTPase cycle,M1,1,0
+1,-2.4,GO:0141193,nuclear receptor-mediated signaling pathway,M1,1,0
+1,-9.7,R-HSA-5653656,Vesicle-mediated transport,M1,1,0
+1,-2.8,WP5493,Effect of dasatinib on the BCR ABL signaling pathway,M1,1,0
+1,-2.2,hsa05213,Endometrial cancer,M1,1,0
+1,-2.3,GO:0070498,interleukin-1-mediated signaling pathway,M1,1,0
+1,-2.4,GO:0009261,ribonucleotide catabolic process,M1,1,0
+1,-5.1,GO:0032660,regulation of interleukin-17 production,M1,1,0
+1,-3.4,hsa04217,Necroptosis,M1,1,0
+1,-2.4,GO:0051865,protein autoubiquitination,M1,1,0
+1,-4.8,hsa04810,Regulation of actin cytoskeleton,M1,1,0
+1,-3.8,GO:0007163,establishment or maintenance of cell polarity,M1,1,0
+1,-2.2,R-HSA-2644602,Signaling by NOTCH1 PEST Domain Mutants in Cancer,M1,1,0
+1,-2.1,GO:0032418,lysosome localization,M1,1,0
+1,-2.1,GO:0051592,response to calcium ion,M1,1,0
+1,-3.1,GO:0002476,antigen processing and presentation of endogenous peptide antigen via MHC class Ib,M1,1,0
+1,-2.1,GO:0043124,negative regulation of canonical NF-kappaB signal transduction,M1,1,0
+1,-4.6,GO:0042116,macrophage activation,M1,1,0
+1,-2.7,GO:0002228,natural killer cell mediated immunity,M1,1,0
+1,-6.9,hsa04071,Sphingolipid signaling pathway,M1,1,0
+1,-4.8,R-HSA-9612973,Autophagy,M1,1,0
+1,-3.4,R-HSA-195721,Signaling by WNT,M1,1,0
+1,-11,GO:0032675,regulation of interleukin-6 production,M1,1,0
+1,-2.1,GO:0002826,negative regulation of T-helper 1 type immune response,M1,1,0
+1,-3.7,GO:0032735,positive regulation of interleukin-12 production,M1,1,0
+1,-2.9,GO:0065005,protein-lipid complex assembly,M1,1,0
+1,-3.1,GO:0046486,glycerolipid metabolic process,M1,1,0
+1,-2.2,R-HSA-112315,Transmission across Chemical Synapses,M1,1,0
+1,-3.2,M3468,NABA ECM REGULATORS,M1,1,0
+1,-2.6,R-HSA-2122947,NOTCH1 Intracellular Domain Regulates Transcription,M1,1,0
+1,-3.9,GO:0002726,positive regulation of T cell cytokine production,M1,1,0
+1,-3.1,hsa05150,Staphylococcus aureus infection,M1,1,0
+1,-2.8,R-HSA-416476,G alpha (q) signalling events,M1,1,0
+1,-2.8,GO:0010976,positive regulation of neuron projection development,M1,1,0
+1,-4.9,GO:0016567,protein ubiquitination,M1,1,0
+1,-6.6,GO:0007041,lysosomal transport,M1,1,0
+1,-4.4,GO:0061081,positive regulation of myeloid leukocyte cytokine production involved in immune response,M1,1,0
+1,-2.6,GO:0002504,antigen processing and presentation of peptide or polysaccharide antigen via MHC class II,M1,1,0
+1,-4.7,WP2806,Complement system,M1,1,0
+1,-4.1,M200,PID ERA GENOMIC PATHWAY,M1,1,0
+1,-2.1,GO:0032703,negative regulation of interleukin-2 production,M1,1,0
+1,-7.2,R-HSA-9658195,Leishmania infection,M1,1,0
+1,-8.3,GO:0001910,regulation of leukocyte mediated cytotoxicity,M1,1,0
+1,-2.9,GO:0090407,organophosphate biosynthetic process,M1,1,0
+1,-3.6,GO:0051640,organelle localization,M1,1,0
+1,-3.4,GO:0007159,leukocyte cell-cell adhesion,M1,1,0
+1,-6.7,GO:0030833,regulation of actin filament polymerization,M1,1,0
+1,-3.1,R-HSA-9840310,Glycosphingolipid catabolism,M1,1,0
+1,-5.1,hsa04510,Focal adhesion,M1,1,0
+1,-2.4,GO:0140895,cell surface toll-like receptor signaling pathway,M1,1,0
+1,-2.6,WP205,IL7 signaling,M1,1,0
+1,-3.9,GO:0046640,regulation of alpha-beta T cell proliferation,M1,1,0
+1,-4,GO:0015828,tyrosine transport,M1,1,0
+1,-3.7,GO:0014044,Schwann cell development,M1,1,0
+1,-3.1,R-HSA-205043,NRIF signals cell death from the nucleus,M1,1,0
+1,-2.6,WP5221,2q11 2 copy number variation syndrome,M1,1,0
+1,-6.3,R-HSA-447115,Interleukin-12 family signaling,M1,1,0
+1,-2.2,GO:1904996,positive regulation of leukocyte adhesion to vascular endothelial cell,M1,1,0
+1,-2.1,R-HSA-9609736,Assembly and cell surface presentation of NMDA receptors,M1,1,0
+1,-4.5,WP5576,Killer cell immunoglobulin like receptors and human leukocyte antigen C pathway,M1,1,0
+1,-2.3,GO:0006644,phospholipid metabolic process,M1,1,0
+1,-5.4,hsa05221,Acute myeloid leukemia,M1,1,0
+1,-4,GO:0002763,positive regulation of myeloid leukocyte differentiation,M1,1,0
+1,-2.7,GO:0071347,cellular response to interleukin-1,M1,1,0
+1,-4.1,R-HSA-373755,Semaphorin interactions,M1,1,0
+1,-2.1,R-HSA-8955332,Carboxyterminal post-translational modifications of tubulin,M1,1,0
+1,-3.5,GO:0006885,regulation of pH,M1,1,0
+1,-4,R-HSA-1169410,Antimicrobial mechanism of IFN-stimulated genes,M1,1,0
+1,-4.4,R-HSA-388396,GPCR downstream signalling,M1,1,0
+1,-3.8,WP195,IL1 signaling,M1,1,0
+1,-3.5,GO:0019058,viral life cycle,M1,1,0
+1,-5.8,GO:0071356,cellular response to tumor necrosis factor,M1,1,0
+1,-2.7,R-HSA-917729,Endosomal Sorting Complex Required For Transport (ESCRT),M1,1,0
+1,-7.7,hsa05417,Lipid and atherosclerosis,M1,1,0
+1,-2.1,R-HSA-5675221,Negative regulation of MAPK pathway,M1,1,0
+1,-5.2,WP4877,Host pathogen interaction of human coronaviruses MAPK signaling,M1,1,0
+1,-2.8,GO:0042542,response to hydrogen peroxide,M1,1,0
+1,-2.6,GO:0014013,regulation of gliogenesis,M1,1,0
+1,-8.1,R-HSA-9675108,Nervous system development,M1,1,0
+1,-2.9,GO:0010874,regulation of cholesterol efflux,M1,1,0
+1,-6.8,GO:1903038,negative regulation of leukocyte cell-cell adhesion,M1,1,0
+1,-7.4,R-HSA-975155,MyD88 dependent cascade initiated on endosome,M1,1,0
+1,-2.3,hsa05330,Allograft rejection,M1,1,0
+1,-6.4,GO:0042742,defense response to bacterium,M1,1,0
+1,-3.4,GO:0062014,negative regulation of small molecule metabolic process,M1,1,0
+1,-3.6,R-HSA-9013694,Signaling by NOTCH4,M1,1,0
+1,-2.6,GO:0097396,response to interleukin-17,M1,1,0
+1,-3.3,GO:0006091,generation of precursor metabolites and energy,M1,1,0
+1,-2.6,M103,PID S1P S1P1 PATHWAY,M1,1,0
+1,-3.9,WP4666,Hepatitis B infection,M1,1,0
+1,-2.4,GO:0045589,regulation of regulatory T cell differentiation,M1,1,0
+1,-3,R-HSA-418594,G alpha (i) signalling events,M1,1,0
+1,-2.6,GO:0045834,positive regulation of lipid metabolic process,M1,1,0
+1,-6.2,GO:0032943,mononuclear cell proliferation,M1,1,0
+1,-2.7,WP4630,Measles virus infection,M1,1,0
+1,-8.8,GO:0006968,cellular defense response,M1,1,0
+1,-2.9,R-HSA-2682334,EPH-Ephrin signaling,M1,1,0
+1,-16,GO:0002694,regulation of leukocyte activation,M1,1,0
+1,-5.9,GO:0002761,regulation of myeloid leukocyte differentiation,M1,1,0
+1,-2.4,hsa05215,Prostate cancer,M1,1,0
+1,-6.9,WP2877,Vitamin D receptor pathway,M1,1,0
+1,-2.6,GO:0006096,glycolytic process,M1,1,0
+1,-3.5,GO:0016237,microautophagy,M1,1,0
+1,-7.4,GO:0002237,response to molecule of bacterial origin,M1,1,0
+1,-3.1,GO:0043313,regulation of neutrophil degranulation,M1,1,0
+1,-17,GO:0002765,immune response-inhibiting signal transduction,M1,1,0
+1,-2.2,WP5496,Targeted therapy in breast cancer,M1,1,0
+1,-4.9,GO:0032655,regulation of interleukin-12 production,M1,1,0
+1,-4.7,R-HSA-8980692,RHOA GTPase cycle,M1,1,0
+1,-2.8,GO:0043549,regulation of kinase activity,M1,1,0
+1,-4,GO:0140888,interferon-mediated signaling pathway,M1,1,0
+1,-5,R-HSA-9725370,Signaling by ALK fusions and activated point mutants,M1,1,0
+1,-3.5,GO:0007272,ensheathment of neurons,M1,1,0
+1,-2.1,hsa04940,Type I diabetes mellitus,M1,1,0
+1,-2.6,GO:0031915,positive regulation of synaptic plasticity,M1,1,0
+1,-2.3,GO:0002717,positive regulation of natural killer cell mediated immunity,M1,1,0
+1,-3.4,GO:0106014,regulation of inflammatory response to wounding,M1,1,0
+1,-2.5,R-HSA-5663220,RHO GTPases Activate Formins,M1,1,0
+1,-6.9,GO:0002709,regulation of T cell mediated immunity,M1,1,0
+1,-4,GO:0003332,negative regulation of extracellular matrix constituent secretion,M1,1,0
+1,-9.9,GO:0050867,positive regulation of cell activation,M1,1,0
+1,-3.2,R-HSA-8950505,Gene and protein expression by JAK-STAT signaling after Interleukin-12 stimulation,M1,1,0
+1,-2.4,GO:0032376,positive regulation of cholesterol transport,M1,1,0
+1,-2.1,GO:0010715,regulation of extracellular matrix disassembly,M1,1,0
+1,-4.8,GO:0002688,regulation of leukocyte chemotaxis,M1,1,0
+1,-5.7,GO:0032729,positive regulation of type II interferon production,M1,1,0
+1,-2.8,WP1559,Transcription factors regulate miRNAs related to cardiac hypertrophy,M1,1,0
+1,-3.7,GO:0002009,morphogenesis of an epithelium,M1,1,0
+1,-8,GO:0002366,leukocyte activation involved in immune response,M1,1,0
+1,-2.9,R-HSA-917937,Iron uptake and transport,M1,1,0
+1,-3.9,GO:0042158,lipoprotein biosynthetic process,M1,1,0
+1,-2.6,GO:0090313,regulation of protein targeting to membrane,M1,1,0
+1,-3.1,GO:0097006,regulation of plasma lipoprotein particle levels,M1,1,0
+1,-3.3,GO:0006911,"phagocytosis, engulfment",M1,1,0
+1,-3.1,R-HSA-5668541,TNFR2 non-canonical NF-kB pathway,M1,1,0
+1,-2.2,GO:0051898,negative regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction,M1,1,0
+1,-2.9,GO:1901223,negative regulation of non-canonical NF-kappaB signal transduction,M1,1,0
+1,-2.1,GO:0043161,proteasome-mediated ubiquitin-dependent protein catabolic process,M1,1,0
+1,-2.8,GO:0034762,regulation of transmembrane transport,M1,1,0
+1,-2.7,GO:0016482,cytosolic transport,M1,1,0
+1,-2.2,GO:0042554,superoxide anion generation,M1,1,0
+1,-3.2,GO:0019217,regulation of fatty acid metabolic process,M1,1,0
+1,-2.8,GO:0006740,NADPH regeneration,M1,1,0
+1,-2.3,GO:0002475,antigen processing and presentation via MHC class Ib,M1,1,0
+1,-4.5,R-HSA-9020702,Interleukin-1 signaling,M1,1,0
+1,-2.2,R-HSA-975144,IRAK1 recruits IKK complex upon TLR7/8 or 9 stimulation,M1,1,0
+1,-3.5,GO:0048708,astrocyte differentiation,M1,1,0
+1,-2.4,WP619,Type II interferon signaling,M1,1,0
+1,-3.6,GO:0099177,regulation of trans-synaptic signaling,M1,1,0
+1,-2.1,GO:0033147,negative regulation of intracellular estrogen receptor signaling pathway,M1,1,0
+1,-4.2,GO:1900015,regulation of cytokine production involved in inflammatory response,M1,1,0
+1,-3.3,GO:0032814,regulation of natural killer cell activation,M1,1,0
+1,-2.1,GO:0030010,establishment of cell polarity,M1,1,0
+1,-4,GO:0030522,intracellular receptor signaling pathway,M1,1,0
+1,-2.5,WP1544,MicroRNAs in cardiomyocyte hypertrophy,M1,1,0
+1,-8.3,GO:0045089,positive regulation of innate immune response,M1,1,0
+1,-2.1,CORUM:6344,TNF-R1-associated signaling complex,M1,1,0
+1,-2.4,GO:0032369,negative regulation of lipid transport,M1,1,0
+1,-4,hsa04360,Axon guidance,M1,1,0
+1,-2.4,R-HSA-209560,NF-kB is activated and signals survival,M1,1,0
+1,-2.3,GO:0043372,"positive regulation of CD4-positive, alpha-beta T cell differentiation",M1,1,0
+1,-3.4,WP5362,TAR syndrome,M1,1,0
+1,-2.2,GO:0035019,somatic stem cell population maintenance,M1,1,0
+1,-2.6,hsa04929,GnRH secretion,M1,1,0
+1,-4.8,GO:0050920,regulation of chemotaxis,M1,1,0
+1,-4.6,GO:0071675,regulation of mononuclear cell migration,M1,1,0
+1,-2.6,R-HSA-381340,Transcriptional regulation of white adipocyte differentiation,M1,1,0
+1,-5.4,GO:0002707,negative regulation of lymphocyte mediated immunity,M1,1,0
+1,-11,GO:1903706,regulation of hemopoiesis,M1,1,0
+1,-3.7,R-HSA-9674555,Signaling by CSF3 (G-CSF),M1,1,0
+1,-3,WP3646,Hepatitis C and hepatocellular carcinoma,M1,1,0
+1,-5.6,GO:0060341,regulation of cellular localization,M1,1,0
+1,-3,GO:0061900,glial cell activation,M1,1,0
+1,-6.5,GO:0043122,regulation of canonical NF-kappaB signal transduction,M1,1,0
+1,-5.8,GO:0002715,regulation of natural killer cell mediated immunity,M1,1,0
+1,-4.5,hsa05010,Alzheimer disease,M1,1,0
+1,-2.2,R-HSA-2173788,Downregulation of TGF-beta receptor signaling,M1,1,0
+1,-3.4,GO:0001914,regulation of T cell mediated cytotoxicity,M1,1,0
+1,-2.3,GO:0010562,positive regulation of phosphorus metabolic process,M1,1,0
+1,-2.6,GO:0042590,antigen processing and presentation of exogenous peptide antigen via MHC class I,M1,1,0
+1,-4.8,R-HSA-9679506,SARS-CoV Infections,M1,1,0
+1,-5.6,hsa05133,Pertussis,M1,1,0
+1,-6.3,R-HSA-382551,Transport of small molecules,M1,1,0
+1,-2.3,GO:0032494,response to peptidoglycan,M1,1,0
+1,-7.3,GO:0002698,negative regulation of immune effector process,M1,1,0
+1,-2.1,GO:0051014,actin filament severing,M1,1,0
+1,-5.5,hsa04517,IgSF CAM signaling,M1,1,0
+1,-4.4,GO:0038155,interleukin-23-mediated signaling pathway,M1,1,0
+1,-2.9,GO:0035239,tube morphogenesis,M1,1,0
+1,-7.9,hsa05165,Human papillomavirus infection,M1,1,0
+1,-2.9,GO:0044283,small molecule biosynthetic process,M1,1,0
+1,-2.2,R-HSA-9659379,Sensory processing of sound,M1,1,0
+1,-4.6,GO:0006366,transcription by RNA polymerase II,M1,1,0
+1,-2.5,GO:0097529,myeloid leukocyte migration,M1,1,0
+1,-5.3,GO:0010935,regulation of macrophage cytokine production,M1,1,0
+1,-5.2,GO:0045730,respiratory burst,M1,1,0
+1,-3.2,M115,PID REG GR PATHWAY,M1,1,0
+1,-2.4,WP127,IL5 signaling,M1,1,0
+1,-2.8,GO:1904018,positive regulation of vasculature development,M1,1,0
+1,-2.3,WP61,Notch signaling,M1,1,0
+1,-2.3,GO:1903531,negative regulation of secretion by cell,M1,1,0
+1,-2.5,hsa05110,Vibrio cholerae infection,M1,1,0
+1,-2.9,WP5198,Inflammatory bowel disease signaling,M1,1,0
+1,-2.4,GO:0061620,glycolytic process through glucose-6-phosphate,M1,1,0
+1,-2.2,WP2849,Hematopoietic stem cell differentiation,M1,1,0
+1,-2.5,GO:0035666,TRIF-dependent toll-like receptor signaling pathway,M1,1,0
+1,-2.1,R-HSA-162588,Budding and maturation of HIV virion,M1,1,0
+1,-2.1,R-HSA-4086400,PCP/CE pathway,M1,1,0
+1,-5.2,GO:0031342,negative regulation of cell killing,M1,1,0
+1,-3.4,M110,PID IL1 PATHWAY,M1,1,0
+1,-4.1,M10,PID BCR 5PATHWAY,M1,1,0
+1,-2.1,GO:0090316,positive regulation of intracellular protein transport,M1,1,0
+1,-6.2,GO:0032649,regulation of type II interferon production,M1,1,0
+1,-2.7,WP5205,Clock controlled autophagy in bone metabolism,M1,1,0
+1,-2.4,M22,PID GMCSF PATHWAY,M1,1,0
+1,-13,GO:0007033,vacuole organization,M1,1,0
+1,-2,GO:1903556,negative regulation of tumor necrosis factor superfamily cytokine production,M1,1,0
+1,-2.1,R-HSA-69541,Stabilization of p53,M1,1,0
+1,-3,hsa04920,Adipocytokine signaling pathway,M1,1,0
+1,-3.2,M196,PID IL23 PATHWAY,M1,1,0
+1,-3.3,GO:0042270,protection from natural killer cell mediated cytotoxicity,M1,1,0
+1,-3.4,R-HSA-9006931,Signaling by Nuclear Receptors,M1,1,0
+1,-2.1,R-HSA-69017,CDK-mediated phosphorylation and removal of Cdc6,M1,1,0
+1,-4.1,GO:0045071,negative regulation of viral genome replication,M1,1,0
+1,-2,GO:0006821,chloride transport,M1,1,0
+1,-2.1,GO:0141137,"positive regulation of gene expression, epigenetic",M1,1,0
+1,-5.8,WP306,Focal adhesion,M1,1,0
+1,-3.8,GO:0002221,pattern recognition receptor signaling pathway,M1,1,0
+1,-2.4,GO:0038096,Fc-gamma receptor signaling pathway involved in phagocytosis,M1,1,0
+1,-2.2,GO:0045055,regulated exocytosis,M1,1,0
+1,-3.9,GO:0051017,actin filament bundle assembly,M1,1,0
+1,-2.4,R-HSA-2565942,Regulation of PLK1 Activity at G2/M Transition,M1,1,0
+1,-3.5,GO:0008366,axon ensheathment,M1,1,0
+1,-2.6,R-HSA-190840,Microtubule-dependent trafficking of connexons from Golgi to the plasma membrane,M1,1,0
+1,-2.1,GO:0032878,regulation of establishment or maintenance of cell polarity,M1,1,0
+1,-2.8,GO:0051223,regulation of protein transport,M1,1,0
+1,-2.7,R-HSA-418597,G alpha (z) signalling events,M1,1,0
+1,-5.6,GO:0046651,lymphocyte proliferation,M1,1,0
+1,-2.2,GO:0035994,response to muscle stretch,M1,1,0
+1,-2.6,GO:0097398,cellular response to interleukin-17,M1,1,0
+1,-2.7,GO:0032689,negative regulation of type II interferon production,M1,1,0
+1,-3.5,GO:0044088,regulation of vacuole organization,M1,1,0
+1,-2.4,GO:0019364,pyridine nucleotide catabolic process,M1,1,0
+1,-2.4,GO:0032386,regulation of intracellular transport,M1,1,0
+1,-5.1,GO:0071375,cellular response to peptide hormone stimulus,M1,1,0
+1,-2.8,GO:0038093,Fc receptor signaling pathway,M1,1,0
+1,-2.3,GO:0022010,central nervous system myelination,M1,1,0
+1,-5.7,GO:0006898,receptor-mediated endocytosis,M1,1,0
+1,-8.8,R-HSA-5663202,Diseases of signal transduction by growth factor receptors and second messengers,M1,1,0
+1,-3.4,GO:0006497,protein lipidation,M1,1,0
+1,-3.1,GO:0009117,nucleotide metabolic process,M1,1,0
+1,-2.8,hsa05323,Rheumatoid arthritis,M1,1,0
+1,-3.2,GO:0007042,lysosomal lumen acidification,M1,1,0
+1,-2.3,R-HSA-388841,Regulation of T cell activation by CD28 family,M1,1,0
+1,-3.2,hsa04814,Motor proteins,M1,1,0
+1,-2.8,GO:0045955,negative regulation of calcium ion-dependent exocytosis,M1,1,0
+1,-3.5,GO:1901342,regulation of vasculature development,M1,1,0
+1,-13,R-HSA-198933,Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell,M1,1,0
+1,-2.3,R-HSA-174084,Autodegradation of Cdh1 by Cdh1:APC/C,M1,1,0
+1,-2.7,GO:0055088,lipid homeostasis,M1,1,0
+1,-4,GO:1903900,regulation of viral life cycle,M1,1,0
+1,-4.1,R-HSA-9029569,NR1H3 & NR1H2 regulate gene expression linked to cholesterol transport and efflux,M1,1,0
+1,-3.7,WP5331,Autophagy in pancreatic ductal adenocarcinoma,M1,1,0
+1,-2.7,R-HSA-9006936,Signaling by TGFB family members,M1,1,0
+1,-2.2,GO:0046642,negative regulation of alpha-beta T cell proliferation,M1,1,0
+1,-3.3,GO:0030258,lipid modification,M1,1,0
+1,-4.2,GO:0002224,toll-like receptor signaling pathway,M1,1,0
+1,-6.7,M159,PID AMB2 NEUTROPHILS PATHWAY,M1,1,0
+1,-5.8,WP69,T cell receptor signaling,M1,1,0
+1,-5.6,GO:0032970,regulation of actin filament-based process,M1,1,0
+1,-4.2,GO:0051924,regulation of calcium ion transport,M1,1,0
+1,-2.7,GO:2000341,regulation of chemokine (C-X-C motif) ligand 2 production,M1,1,0
+1,-2.3,hsa04921,Oxytocin signaling pathway,M1,1,0
+1,-2.9,GO:0010611,regulation of cardiac muscle hypertrophy,M1,1,0
+1,-7.7,GO:0070661,leukocyte proliferation,M1,1,0
+1,-4.4,R-HSA-9013404,RAC2 GTPase cycle,M1,1,0
+1,-6.8,GO:0042119,neutrophil activation,M1,1,0
+1,-9.4,hsa04062,Chemokine signaling pathway,M1,1,0
+1,-3.7,GO:0006753,nucleoside phosphate metabolic process,M1,1,0
+1,-17,GO:0045088,regulation of innate immune response,M1,1,0
+1,-3.9,GO:0070482,response to oxygen levels,M1,1,0
+1,-2.2,GO:0045453,bone resorption,M1,1,0
+1,-6.8,WP395,IL4 signaling,M1,1,0
+1,-2.9,GO:1904062,regulation of monoatomic cation transmembrane transport,M1,1,0
+1,-5.3,GO:0001701,in utero embryonic development,M1,1,0
+1,-2.4,hsa05416,Viral myocarditis,M1,1,0
+1,-2.1,hsa04970,Salivary secretion,M1,1,0
+1,-11,GO:0030097,hemopoiesis,M1,1,0
+1,-2.4,GO:0002577,regulation of antigen processing and presentation,M1,1,0
+1,-3.5,hsa04936,Alcoholic liver disease,M1,1,0
+1,-6.1,GO:0019752,carboxylic acid metabolic process,M1,1,0
+1,-3,GO:0050851,antigen receptor-mediated signaling pathway,M1,1,0
+1,-7,GO:0002718,regulation of cytokine production involved in immune response,M1,1,0
+1,-3,hsa05120,Epithelial cell signaling in Helicobacter pylori infection,M1,1,0
+1,-2.1,WP3865,Novel intracellular components of RIG I like receptor pathway,M1,1,0
+1,-4.2,GO:0032479,regulation of type I interferon production,M1,1,0
+1,-3.9,GO:0032667,regulation of interleukin-23 production,M1,1,0
+1,-2.6,GO:0002495,antigen processing and presentation of peptide antigen via MHC class II,M1,1,0
+1,-11,GO:0002253,activation of immune response,M1,1,0
+1,-9.6,GO:0045785,positive regulation of cell adhesion,M1,1,0
+1,-2.3,M274,PID LYMPH ANGIOGENESIS PATHWAY,M1,1,0
+1,-2,R-HSA-9634597,GPER1 signaling,M1,1,0
+1,-8.5,GO:0050870,positive regulation of T cell activation,M1,1,0
+1,-2.5,GO:0002838,negative regulation of immune response to tumor cell,M1,1,0
+1,-4.5,GO:0009896,positive regulation of catabolic process,M1,1,0
+1,-2.1,GO:0070102,interleukin-6-mediated signaling pathway,M1,1,0
+1,-5.1,R-HSA-71387,Metabolism of carbohydrates and carbohydrate derivatives,M1,1,0
+1,-3.9,GO:0008610,lipid biosynthetic process,M1,1,0
+1,-3,WP4223,Ras signaling,M1,1,0
+1,-3,GO:0031334,positive regulation of protein-containing complex assembly,M1,1,0
+1,-4.1,GO:0071496,cellular response to external stimulus,M1,1,0
+1,-3.3,R-HSA-432720,Lysosome Vesicle Biogenesis,M1,1,0
+1,-2.7,GO:0045742,positive regulation of epidermal growth factor receptor signaling pathway,M1,1,0
+1,-2.1,GO:0050852,T cell receptor signaling pathway,M1,1,0
+1,-3.3,GO:0002825,regulation of T-helper 1 type immune response,M1,1,0
+1,-2.2,GO:1902893,regulation of miRNA transcription,M1,1,0
+1,-4.6,GO:0002724,regulation of T cell cytokine production,M1,1,0
+1,-2.5,GO:0006509,membrane protein ectodomain proteolysis,M1,1,0
+1,-7.9,GO:0007162,negative regulation of cell adhesion,M1,1,0
+1,-2.6,GO:2000343,positive regulation of chemokine (C-X-C motif) ligand 2 production,M1,1,0
+1,-3.7,GO:0080135,regulation of cellular response to stress,M1,1,0
+1,-2.9,GO:0032365,intracellular lipid transport,M1,1,0
+1,-14,GO:0006897,endocytosis,M1,1,0
+1,-6.7,GO:0010506,regulation of autophagy,M1,1,0
+1,-4.3,GO:0042982,amyloid precursor protein metabolic process,M1,1,0
+1,-3.1,GO:0046903,secretion,M1,1,0
+1,-2.9,WP2328,Allograft rejection,M1,1,0
+1,-2.7,GO:0061909,autophagosome-lysosome fusion,M1,1,0
+1,-5.3,GO:0051129,negative regulation of cellular component organization,M1,1,0
+1,-4.3,R-HSA-9664422,FCGR3A-mediated phagocytosis,M1,1,0
+1,-2.6,M240,PID SYNDECAN 2 PATHWAY,M1,1,0
+1,-13,R-HSA-9012999,RHO GTPase cycle,M1,1,0
+1,-3.2,WP3932,Focal adhesion PI3K Akt mTOR signaling,M1,1,0
+1,-4.3,GO:0046597,host-mediated suppression of symbiont invasion,M1,1,0
+1,-2.3,GO:0140467,integrated stress response signaling,M1,1,0
+1,-4.5,R-HSA-2172127,DAP12 interactions,M1,1,0
+1,-13,GO:0098657,import into cell,M1,1,0
+1,-3.5,GO:0042058,regulation of epidermal growth factor receptor signaling pathway,M1,1,0
+1,-6.5,GO:0002708,positive regulation of lymphocyte mediated immunity,M1,1,0
+1,-2.4,GO:2000010,positive regulation of protein localization to cell surface,M1,1,0
+1,-3.6,GO:0001843,neural tube closure,M1,1,0
+1,-2.2,GO:0001773,myeloid dendritic cell activation,M1,1,0
+1,-3.7,GO:0072657,protein localization to membrane,M1,1,0
+1,-10,hsa04142,Lysosome,M1,1,0
+1,-2.4,GO:0022406,membrane docking,M1,1,0
+1,-4.5,GO:0060326,cell chemotaxis,M1,1,0
+1,-2.4,GO:0070943,neutrophil-mediated killing of symbiont cell,M1,1,0
+1,-2.7,WP4863,Host pathogen interaction of human coronaviruses autophagy,M1,1,0
+1,-3.4,WP5347,IL26 signaling,M1,1,0
+1,-15,GO:0002831,regulation of response to biotic stimulus,M1,1,0
+1,-5.9,WP286,IL3 signaling,M1,1,0
+1,-7.7,R-HSA-168188,Toll Like Receptor TLR6:TLR2 Cascade,M1,1,0
+1,-2.1,M187,PID TRKR PATHWAY,M1,1,0
+1,-5.9,GO:0080171,lytic vacuole organization,M1,1,0
+1,-3.1,R-HSA-71336,Pentose phosphate pathway,M1,1,0
+1,-3.3,GO:0051453,regulation of intracellular pH,M1,1,0
+1,-6.6,WP5124,Alzheimer 39 s disease,M1,1,0
+1,-4.9,hsa04915,Estrogen signaling pathway,M1,1,0
+1,-2.1,R-HSA-112314,Neurotransmitter receptors and postsynaptic signal transmission,M1,1,0
+1,-2.8,GO:0055089,fatty acid homeostasis,M1,1,0
+1,-6.5,GO:0045953,negative regulation of natural killer cell mediated cytotoxicity,M1,1,0
+1,-2.2,GO:0090114,COPII-coated vesicle budding,M1,1,0
+1,-8.3,GO:0032755,positive regulation of interleukin-6 production,M1,1,0
+1,-2.2,GO:0034121,regulation of toll-like receptor signaling pathway,M1,1,0
+1,-5.2,R-HSA-2029480,Fcgamma receptor (FCGR) dependent phagocytosis,M1,1,0
+1,-2.4,WP722,Serotonin HTR1 group and FOS pathway,M1,1,0
+1,-8.9,R-HSA-983169,Class I MHC mediated antigen processing & presentation,M1,1,0
+1,-2.3,GO:0015908,fatty acid transport,M1,1,0
+1,-2.8,GO:0006887,exocytosis,M1,1,0
+1,-3,GO:0010614,negative regulation of cardiac muscle hypertrophy,M1,1,0
+1,-3.1,R-HSA-193639,p75NTR signals via NF-kB,M1,1,0
+1,-2.3,R-HSA-8856688,Golgi-to-ER retrograde transport,M1,1,0
+1,-5.4,R-HSA-109581,Apoptosis,M1,1,0
+1,-3.3,GO:0009437,carnitine metabolic process,M1,1,0
+1,-3.9,WP5537,Psoriasis mechanism and therapies,M1,1,0
+1,-2,GO:0051648,vesicle localization,M1,1,0
+1,-5.8,R-HSA-76005,Response to elevated platelet cytosolic Ca2+,M1,1,0
+1,-3,GO:0042325,regulation of phosphorylation,M1,1,0
+1,-6.5,GO:0030162,regulation of proteolysis,M1,1,0
+1,-5.5,GO:1903131,mononuclear cell differentiation,M1,1,0
+1,-3.9,GO:0014020,primary neural tube formation,M1,1,0
+1,-3.8,GO:0006690,icosanoid metabolic process,M1,1,0
+1,-3.3,GO:0051153,regulation of striated muscle cell differentiation,M1,1,0
+1,-4.4,GO:0002477,antigen processing and presentation of exogenous peptide antigen via MHC class Ib,M1,1,0
+1,-2.4,WP2006,miR targeted genes in squamous cell,M1,1,0
+1,-4,R-HSA-9705683,SARS-CoV-2-host interactions,M1,1,0
+1,-3.2,WP2004,miR targeted genes in lymphocytes,M1,1,0
+1,-4.1,R-HSA-9006925,Intracellular signaling by second messengers,M1,1,0
+1,-2,WP2870,Extracellular vesicle mediated signaling in recipient cells,M1,1,0
+1,-3.9,GO:0002687,positive regulation of leukocyte migration,M1,1,0
+1,-6.4,GO:0010256,endomembrane system organization,M1,1,0
+1,-7.4,R-HSA-446203,Asparagine N-linked glycosylation,M1,1,0
+1,-10,R-HSA-1236975,Antigen processing-Cross presentation,M1,1,0
+1,-3.2,GO:0050922,negative regulation of chemotaxis,M1,1,0
+1,-2.2,GO:0009134,nucleoside diphosphate catabolic process,M1,1,0
+1,-2.2,GO:0048278,vesicle docking,M1,1,0
+1,-3.2,M50,PID PTP1B PATHWAY,M1,1,0
+1,-2.7,GO:0050830,defense response to Gram-positive bacterium,M1,1,0
+1,-2.2,GO:0038127,ERBB signaling pathway,M1,1,0
+1,-9.7,GO:0009617,response to bacterium,M1,1,0
+1,-2.9,GO:0007200,phospholipase C-activating G protein-coupled receptor signaling pathway,M1,1,0
+1,-3.9,GO:0019941,modification-dependent protein catabolic process,M1,1,0
+1,-9.4,GO:0002696,positive regulation of leukocyte activation,M1,1,0
+1,-11,GO:0050863,regulation of T cell activation,M1,1,0
+1,-2.5,GO:0090160,Golgi to lysosome transport,M1,1,0
+1,-6.4,GO:0050728,negative regulation of inflammatory response,M1,1,0
+1,-5.2,GO:0043300,regulation of leukocyte degranulation,M1,1,0
+1,-9.3,GO:0046649,lymphocyte activation,M1,1,0
+1,-2.7,hsa00531,Glycosaminoglycan degradation,M1,1,0
+1,-2.4,GO:0070944,neutrophil-mediated killing of bacterium,M1,1,0
+1,-9.3,R-HSA-9006934,Signaling by Receptor Tyrosine Kinases,M1,1,0
+1,-2.7,hsa04725,Cholinergic synapse,M1,1,0
+1,-4.4,GO:0120035,regulation of plasma membrane bounded cell projection organization,M1,1,0
+1,-6.3,hsa05135,Yersinia infection,M1,1,0
+1,-3.8,GO:0043244,regulation of protein-containing complex disassembly,M1,1,0
+1,-5.7,GO:0001911,negative regulation of leukocyte mediated cytotoxicity,M1,1,0
+1,-9.4,GO:0002699,positive regulation of immune effector process,M1,1,0
+1,-5.5,hsa05163,Human cytomegalovirus infection,M1,1,0
+1,-2.5,M127,PID ERBB1 RECEPTOR PROXIMAL PATHWAY,M1,1,0
+1,-5.9,GO:0031343,positive regulation of cell killing,M1,1,0
+1,-4.8,R-HSA-5621481,C-type lectin receptors (CLRs),M1,1,0
+1,-2.7,R-HSA-512988,"Interleukin-3, Interleukin-5 and GM-CSF signaling",M1,1,0
+1,-9.1,GO:0002521,leukocyte differentiation,M1,1,0
+1,-4.5,GO:0032928,regulation of superoxide anion generation,M1,1,0
+1,-5,GO:0045862,positive regulation of proteolysis,M1,1,0
+1,-2.2,R-HSA-2995410,Nuclear Envelope (NE) Reassembly,M1,1,0
+1,-2.5,hsa05017,Spinocerebellar ataxia,M1,1,0
+1,-2.3,R-HSA-349425,Autodegradation of the E3 ubiquitin ligase COP1,M1,1,0
+1,-2.3,R-HSA-2559582,Senescence-Associated Secretory Phenotype (SASP),M1,1,0
+1,-9.6,GO:0002706,regulation of lymphocyte mediated immunity,M1,1,0
+1,-4.1,R-HSA-450294,MAP kinase activation,M1,1,0
+1,-5.2,GO:0007032,endosome organization,M1,1,0
+1,-6.4,WP4136,Fibrin complement receptor 3 signaling,M1,1,0
+1,-3.5,GO:0021915,neural tube development,M1,1,0
+1,-7.9,R-HSA-1236974,ER-Phagosome pathway,M1,1,0
+1,-12,GO:0034341,response to type II interferon,M1,1,0
+1,-2,M169,PID INTEGRIN2 PATHWAY,M1,1,0
+1,-8.6,GO:0000045,autophagosome assembly,M1,1,0
+1,-6.4,M210,PID IL8 CXCR2 PATHWAY,M1,1,0
+1,-2.6,GO:0008630,intrinsic apoptotic signaling pathway in response to DNA damage,M1,1,0
+1,-6.1,M252,PID IL8 CXCR1 PATHWAY,M1,1,0
+1,-3.5,GO:0104004,cellular response to environmental stimulus,M1,1,0
+1,-11,GO:0141124,intracellular signaling cassette,M1,1,0
+1,-2.2,hsa04724,Glutamatergic synapse,M1,1,0
+1,-2.5,GO:0032815,negative regulation of natural killer cell activation,M1,1,0
+1,-2.2,GO:0019693,ribose phosphate metabolic process,M1,1,0
+1,-4,hsa05166,Human T-cell leukemia virus 1 infection,M1,1,0
+1,-2.1,GO:0043491,phosphatidylinositol 3-kinase/protein kinase B signal transduction,M1,1,0
+1,-2.5,GO:0032715,negative regulation of interleukin-6 production,M1,1,0
+1,-3.9,R-HSA-193692,Regulated proteolysis of p75NTR,M1,1,0
+1,-2,hsa05171,Coronavirus disease - COVID-19,M1,1,0
+1,-2.7,R-HSA-416572,Sema4D induced cell migration and growth-cone collapse,M1,1,0
+1,-13,R-HSA-76002,"Platelet activation, signaling and aggregation",M1,1,0
+1,-4.2,GO:0002474,antigen processing and presentation of peptide antigen via MHC class I,M1,1,0
+1,-2.9,GO:0043299,leukocyte degranulation,M1,1,0
+1,-2.8,hsa04971,Gastric acid secretion,M1,1,0
+1,-11,hsa04145,Phagosome,M1,1,0
+1,-3.2,GO:0036344,platelet morphogenesis,M1,1,0
+1,-4.1,GO:0071621,granulocyte chemotaxis,M1,1,0
+1,-6.3,GO:0008283,cell population proliferation,M1,1,0
+1,-2.4,GO:0015718,monocarboxylic acid transport,M1,1,0
+1,-2.5,R-HSA-3928665,EPH-ephrin mediated repulsion of cells,M1,1,0
+1,-3.3,GO:0030336,negative regulation of cell migration,M1,1,0
+1,-3.5,GO:0016052,carbohydrate catabolic process,M1,1,0
+1,-8,GO:0045637,regulation of myeloid cell differentiation,M1,1,0
+1,-4.2,R-HSA-9007101,Rab regulation of trafficking,M1,1,0
+1,-2.1,GO:0048284,organelle fusion,M1,1,0
+1,-2.9,GO:0071825,protein-lipid complex organization,M1,1,0
+1,-4.9,GO:1902903,regulation of supramolecular fiber organization,M1,1,0
+1,-6.4,WP2332,IL11 signaling,M1,1,0
+1,-4.2,WP4949,16p11 2 proximal deletion syndrome,M1,1,0
+1,-2.9,GO:0042157,lipoprotein metabolic process,M1,1,0
+1,-4.3,R-HSA-6802949,Signaling by RAS mutants,M1,1,0
+1,-5.4,WP5412,8q11 23 RB1CC1 copy number variation,M1,1,0
+1,-4.2,GO:0045670,regulation of osteoclast differentiation,M1,1,0
+1,-4.5,GO:0050900,leukocyte migration,M1,1,0
+1,-6.2,R-HSA-446652,Interleukin-1 family signaling,M1,1,0
+1,-8.9,GO:1905037,autophagosome organization,M1,1,0
+1,-2.1,GO:0007492,endoderm development,M1,1,0
+1,-2.7,GO:0032374,regulation of cholesterol transport,M1,1,0
+1,-2.3,WP4211,Transcriptional cascade regulating adipogenesis,M1,1,0
+1,-2.2,R-HSA-174495,"Synthesis And Processing Of GAG, GAGPOL Polyproteins",M1,1,0
+1,-5.7,hsa04662,B cell receptor signaling pathway,M1,1,0
+1,-2.1,GO:0051098,regulation of binding,M1,1,0
+1,-2.8,R-HSA-5603041,IRAK4 deficiency (TLR2/4),M1,1,0
+1,-3.3,GO:0001932,regulation of protein phosphorylation,M1,1,0
+1,-4.9,GO:0006351,DNA-templated transcription,M1,1,0
+1,-2.2,R-HSA-174113,SCF-beta-TrCP mediated degradation of Emi1,M1,1,0
+1,-2.4,WP5090,Complement system in neuronal development and plasticity,M1,1,0
+1,-2.5,R-HSA-5686938,Regulation of TLR by endogenous ligand,M1,1,0
+1,-8.2,M183,PID IL6 7 PATHWAY,M1,1,0
+1,-2.3,hsa00600,Sphingolipid metabolism,M1,1,0
+1,-6.3,GO:0030832,regulation of actin filament length,M1,1,0
+1,-3.7,M167,PID AP1 PATHWAY,M1,1,0
+1,-5.6,hsa05415,Diabetic cardiomyopathy,M1,1,0
+1,-9,GO:0008360,regulation of cell shape,M1,1,0
+1,-6,GO:0051260,protein homooligomerization,M1,1,0
+1,-3.3,M16801,SIG REGULATION OF THE ACTIN CYTOSKELETON BY RHO GTPASES,M1,1,0
+1,-9.1,GO:0002429,immune response-activating cell surface receptor signaling pathway,M1,1,0
+1,-5.3,GO:0001912,positive regulation of leukocyte mediated cytotoxicity,M1,1,0
+1,-2.9,GO:0060264,regulation of respiratory burst involved in inflammatory response,M1,1,0
+1,-4.7,GO:0060759,regulation of response to cytokine stimulus,M1,1,0
+1,-3.4,GO:0006098,pentose-phosphate shunt,M1,1,0
+1,-2.4,M37,PID NFKAPPAB CANONICAL PATHWAY,M1,1,0
+1,-5.4,GO:0070372,regulation of ERK1 and ERK2 cascade,M1,1,0
+1,-2.3,GO:0009100,glycoprotein metabolic process,M1,1,0
+1,-2.9,GO:0031401,positive regulation of protein modification process,M1,1,0
+1,-4.2,R-HSA-9705671,SARS-CoV-2 activates/modulates innate and adaptive immune responses,M1,1,0
+1,-5.7,GO:1901699,cellular response to nitrogen compound,M1,1,0
+1,-3.7,hsa05022,Pathways of neurodegeneration - multiple diseases,M1,1,0
+1,-4.9,GO:0007596,blood coagulation,M1,1,0
+1,-8.5,GO:0002833,positive regulation of response to biotic stimulus,M1,1,0
+1,-2.1,R-HSA-8943724,Regulation of PTEN gene transcription,M1,1,0
+1,-3.8,GO:0030593,neutrophil chemotaxis,M1,1,0
+1,-2.9,GO:2000564,"regulation of CD8-positive, alpha-beta T cell proliferation",M1,1,0
+1,-8.8,hsa05131,Shigellosis,M1,1,0
+1,-6,GO:1903305,regulation of regulated secretory pathway,M1,1,0
+1,-2.4,R-HSA-9843745,Adipogenesis,M1,1,0
+1,-2.3,R-HSA-390471,Association of TriC/CCT with target proteins during biosynthesis,M1,1,0
+1,-2.6,GO:2000630,positive regulation of miRNA metabolic process,M1,1,0
+1,-2.3,hsa04622,RIG-I-like receptor signaling pathway,M1,1,0
+1,-2.8,R-HSA-9860927,"Turbulent (oscillatory, disturbed) flow shear stress activates signaling by PIEZO1 and integrins in endothelial cells",M1,1,0
+1,-2.7,GO:1905897,regulation of response to endoplasmic reticulum stress,M1,1,0
+1,-3.2,GO:2000316,regulation of T-helper 17 type immune response,M1,1,0
+1,-5.3,GO:0043410,positive regulation of MAPK cascade,M1,1,0
+1,-2.9,R-HSA-937072,TRAF6-mediated induction of TAK1 complex within TLR4 complex,M1,1,0
+1,-9.4,GO:0045824,negative regulation of innate immune response,M1,1,0
+1,-2.1,R-HSA-75893,TNF signaling,M1,1,0
+1,-2.9,GO:0051338,regulation of transferase activity,M1,1,0
+1,-3.8,hsa04270,Vascular smooth muscle contraction,M1,1,0
+1,-2.2,GO:0006068,ethanol catabolic process,M1,1,0
+1,-3.2,WP4747,Netrin UNC5B signaling,M1,1,0
+1,-3.3,GO:0006691,leukotriene metabolic process,M1,1,0
+1,-2.4,GO:0051170,import into nucleus,M1,1,0
+1,-2.2,GO:0051047,positive regulation of secretion,M1,1,0
+1,-3.1,GO:1904747,positive regulation of apoptotic process involved in development,M1,1,0
+1,-3.4,GO:0002281,macrophage activation involved in immune response,M1,1,0
+1,-2.8,R-HSA-77387,Insulin receptor recycling,M1,1,0
+1,-3.2,R-HSA-8978868,Fatty acid metabolism,M1,1,0
+1,-2.2,GO:0031669,cellular response to nutrient levels,M1,1,0
+1,-4.6,GO:0001776,leukocyte homeostasis,M1,1,0
+1,-3.1,WP2795,Cardiac hypertrophic response,M1,1,0
+1,-3.1,GO:0045667,regulation of osteoblast differentiation,M1,1,0
+1,-2,GO:0045732,positive regulation of protein catabolic process,M1,1,0
+1,-3.2,hsa04910,Insulin signaling pathway,M1,1,0
+1,-6.7,GO:0007034,vacuolar transport,M1,1,0
+1,-2.5,GO:1903050,regulation of proteolysis involved in protein catabolic process,M1,1,0
+1,-2.5,R-HSA-5357905,Regulation of TNFR1 signaling,M1,1,0
+1,-3,R-HSA-983168,Antigen processing: Ubiquitination & Proteasome degradation,M1,1,0
+1,-3.7,WP4290,Metabolic reprogramming in colon cancer,M1,1,0
+1,-4.5,R-HSA-5602358,Diseases associated with the TLR signaling cascade,M1,1,0
+1,-4.5,GO:0001959,regulation of cytokine-mediated signaling pathway,M1,1,0
+1,-2,WP4494,Selective expression of chemokine receptors during T cell polarization,M1,1,0
+1,-6.5,WP364,IL6 signaling,M1,1,0
+1,-3.1,R-HSA-5683057,MAPK family signaling cascades,M1,1,0
+1,-2.4,hsa04014,Ras signaling pathway,M1,1,0
+1,-2.2,GO:0005976,polysaccharide metabolic process,M1,1,0
+1,-2.7,R-HSA-5607761,Dectin-1 mediated noncanonical NF-kB signaling,M1,1,0
+1,-2.6,GO:0034765,regulation of monoatomic ion transmembrane transport,M1,1,0
+1,-2.1,GO:0048660,regulation of smooth muscle cell proliferation,M1,1,0
+1,-3.3,hsa04728,Dopaminergic synapse,M1,1,0
+1,-3.5,GO:0040008,regulation of growth,M1,1,0
+1,-2.5,R-HSA-2206281,Mucopolysaccharidoses,M1,1,0
+1,-4.5,hsa04933,AGE-RAGE signaling pathway in diabetic complications,M1,1,0
+1,-3.4,GO:0002483,antigen processing and presentation of endogenous peptide antigen,M1,1,0
+1,-3.7,hsa05020,Prion disease,M1,1,0
+1,-2.6,R-HSA-438064,Post NMDA receptor activation events,M1,1,0
+1,-2.2,hsa05219,Bladder cancer,M1,1,0
+1,-2.1,GO:2000403,positive regulation of lymphocyte migration,M1,1,0
+1,-8.8,GO:0022409,positive regulation of cell-cell adhesion,M1,1,0
+1,-2.2,GO:0045723,positive regulation of fatty acid biosynthetic process,M1,1,0
+1,-2.8,GO:0010565,regulation of ketone metabolic process,M1,1,0
+1,-3.2,GO:0055092,sterol homeostasis,M1,1,0
+1,-5.1,GO:0019216,regulation of lipid metabolic process,M1,1,0
+1,-2.3,R-HSA-1358803,Downregulation of ERBB2:ERBB3 signaling,M1,1,0
+1,-4.4,R-HSA-9818028,NFE2L2 regulates pentose phosphate pathway genes,M1,1,0
+1,-6.3,WP2374,Oncostatin M signaling,M1,1,0
+1,-2.4,GO:0032373,positive regulation of sterol transport,M1,1,0
+1,-5.6,WP23,B cell receptor signaling,M1,1,0
+1,-2,GO:0042113,B cell activation,M1,1,0
+1,-3.3,GO:1902339,positive regulation of apoptotic process involved in morphogenesis,M1,1,0
+1,-3.3,GO:0019068,virion assembly,M1,1,0
+1,-5.3,hsa04926,Relaxin signaling pathway,M1,1,0
+1,-2.8,GO:0099024,plasma membrane invagination,M1,1,0
+1,-2.1,GO:0016053,organic acid biosynthetic process,M1,1,0
+1,-3.4,GO:0002269,leukocyte activation involved in inflammatory response,M1,1,0
+1,-9.6,hsa05132,Salmonella infection,M1,1,0
+1,-2.9,WP1946,Cori cycle,M1,1,0
+1,-10,WP3888,VEGFA VEGFR2 signaling,M1,1,0
+1,-3.7,GO:0043304,regulation of mast cell degranulation,M1,1,0
+1,-2,GO:0051495,positive regulation of cytoskeleton organization,M1,1,0
+1,-3.5,GO:0062012,regulation of small molecule metabolic process,M1,1,0
+1,-6,R-HSA-9755511,KEAP1-NFE2L2 pathway,M1,1,0
+1,-3,GO:1905146,lysosomal protein catabolic process,M1,1,0
+1,-2.4,R-HSA-9013106,RHOC GTPase cycle,M1,1,0
+1,-2.4,GO:0030048,actin filament-based movement,M1,1,0
+1,-4.9,R-HSA-199977,ER to Golgi Anterograde Transport,M1,1,0
+1,-6.3,WP2355,Corticotropin releasing hormone signaling,M1,1,0
+1,-2.7,GO:0097193,intrinsic apoptotic signaling pathway,M1,1,0
+1,-6.2,GO:0010001,glial cell differentiation,M1,1,0
+1,-11,M124,PID CXCR4 PATHWAY,M1,1,0
+1,-2.3,GO:0046635,positive regulation of alpha-beta T cell activation,M1,1,0
+1,-4.3,WP4263,Pancreatic adenocarcinoma pathway,M1,1,0
+1,-3.8,GO:0051607,defense response to virus,M1,1,0
+1,-5.6,GO:0040011,locomotion,M1,1,0
+1,-3.7,GO:0002285,lymphocyte activation involved in immune response,M1,1,0
+1,-2.1,WP5475,Hallmark of cancer sustaining proliferative signaling,M1,1,0
+1,-2.1,R-HSA-68886,M Phase,M1,1,0
+1,-3.2,GO:0032652,regulation of interleukin-1 production,M1,1,0
+1,-8.2,WP5115,Network map of SARS CoV 2 signaling,M1,1,0
+1,-4.1,R-HSA-1632852,Macroautophagy,M1,1,0
+1,-2.5,WP5336,Induction of autophagy and toll like receptor signaling by graphene oxide,M1,1,0
+1,-3.2,GO:0031529,ruffle organization,M1,1,0
+1,-3.7,GO:0043029,T cell homeostasis,M1,1,0
+1,-4.3,GO:2001233,regulation of apoptotic signaling pathway,M1,1,0
+1,-3,hsa04137,Mitophagy - animal,M1,1,0
+1,-2.2,M64,PID S1P S1P4 PATHWAY,M1,1,0
+1,-3.4,GO:0051092,positive regulation of NF-kappaB transcription factor activity,M1,1,0
+1,-3.5,GO:0060606,tube closure,M1,1,0
+1,-2.6,R-HSA-199418,Negative regulation of the PI3K/AKT network,M1,1,0
+1,-2.6,GO:0002752,cell surface pattern recognition receptor signaling pathway,M1,1,0
+1,-2.7,hsa04330,Notch signaling pathway,M1,1,0
+1,-3.8,R-HSA-453274,Mitotic G2-G2/M phases,M1,1,0
+1,-4.4,GO:0032946,positive regulation of mononuclear cell proliferation,M1,1,0
+1,-3.1,GO:0072521,purine-containing compound metabolic process,M1,1,0
+1,-4.2,GO:0032732,positive regulation of interleukin-1 production,M1,1,0
+1,-4.3,R-HSA-9020591,Interleukin-12 signaling,M1,1,0
+1,-2.4,R-HSA-3299685,Detoxification of Reactive Oxygen Species,M1,1,0
+1,-15,GO:0002683,negative regulation of immune system process,M1,1,0
+1,-24,R-HSA-1280215,Cytokine Signaling in Immune system,M1,1,0
+1,-5.7,GO:0006935,chemotaxis,M1,1,0
+1,-6.1,GO:0021782,glial cell development,M1,1,0
+1,-3.4,GO:0030098,lymphocyte differentiation,M1,1,0
+1,-2.9,R-HSA-9683701,Translation of Structural Proteins,M1,1,0
+1,-3.9,hsa04928,"Parathyroid hormone synthesis, secretion and action",M1,1,0
+1,-2.1,R-HSA-9706369,Negative regulation of FLT3,M1,1,0
+1,-3.1,R-HSA-202403,TCR signaling,M1,1,0
+1,-2.6,GO:0010952,positive regulation of peptidase activity,M1,1,0
+1,-2.5,GO:0002643,regulation of tolerance induction,M1,1,0
+1,-3.3,M34,PID TCR PATHWAY,M1,1,0
+1,-2,GO:0120032,regulation of plasma membrane bounded cell projection assembly,M1,1,0
+1,-2.6,WP481,Insulin signaling,M1,1,0
+1,-2.3,hsa04310,Wnt signaling pathway,M1,1,0
+1,-6.1,R-HSA-4420097,VEGFA-VEGFR2 Pathway,M1,1,0
+1,-2.4,GO:0006639,acylglycerol metabolic process,M1,1,0
+1,-6.5,hsa05168,Herpes simplex virus 1 infection,M1,1,0
+1,-3,hsa04922,Glucagon signaling pathway,M1,1,0
+1,-2.1,GO:0052548,regulation of endopeptidase activity,M1,1,0
+1,-2.3,GO:0046835,carbohydrate phosphorylation,M1,1,0
+1,-2.5,GO:0001934,positive regulation of protein phosphorylation,M1,1,0
+1,-2.6,WP4239,Epithelial to mesenchymal transition in colorectal cancer,M1,1,0
+1,-4.6,M237,PID VEGFR1 2 PATHWAY,M1,1,0
+1,-2.4,GO:0006638,neutral lipid metabolic process,M1,1,0
+1,-2.6,hsa04514,Cell adhesion molecule (CAM) interaction,M1,1,0
+1,-3.2,WP4331,Neovascularization processes,M1,1,0
+1,-3.6,R-HSA-9725371,Nuclear events stimulated by ALK signaling in cancer,M1,1,0
+1,-5.5,WP2272,Pathogenic Escherichia coli infection,M1,1,0
+1,-2.6,R-HSA-5610787,Hedgehog 'off' state,M1,1,0
+1,-3.6,R-HSA-1445148,Translocation of SLC2A4 (GLUT4) to the plasma membrane,M1,1,0
+1,-7.2,R-HSA-168181,Toll Like Receptor 7/8 (TLR7/8) Cascade,M1,1,0
+1,-6.8,GO:0032760,positive regulation of tumor necrosis factor production,M1,1,0
+1,-3.2,M65,PID FRA PATHWAY,M1,1,0
+1,-5.4,GO:0031399,regulation of protein modification process,M1,1,0
+1,-4.1,WP2203,Thymic stromal lymphopoietin TSLP signaling,M1,1,0
+1,-3.3,GO:0060253,negative regulation of glial cell proliferation,M1,1,0
+1,-3.5,GO:0071260,cellular response to mechanical stimulus,M1,1,0
+1,-2.2,GO:0048732,gland development,M1,1,0
+1,-2.6,GO:0045655,regulation of monocyte differentiation,M1,1,0
+1,-2.4,R-HSA-418346,Platelet homeostasis,M1,1,0
+1,-4,WP5561,Integrative Analysis of Treg Glial Interactions,M1,1,0
+1,-2.1,GO:0070207,protein homotrimerization,M1,1,0
+1,-2.9,GO:0014741,negative regulation of muscle hypertrophy,M1,1,0
+1,-2.2,hsa05014,Amyotrophic lateral sclerosis,M1,1,0
+1,-3.1,R-HSA-5673001,RAF/MAP kinase cascade,M1,1,0
+1,-4.3,GO:0070201,regulation of establishment of protein localization,M1,1,0
+1,-3.2,GO:1990266,neutrophil migration,M1,1,0
+1,-3.1,GO:0015711,organic anion transport,M1,1,0
+1,-2.5,GO:0097190,apoptotic signaling pathway,M1,1,0
+1,-4.7,GO:0045639,positive regulation of myeloid cell differentiation,M1,1,0
+1,-4.8,GO:0032446,protein modification by small protein conjugation,M1,1,0
+1,-2.1,R-HSA-4641258,Degradation of DVL,M1,1,0
+1,-2.5,R-HSA-9020956,Interleukin-27 signaling,M1,1,0
+1,-2.9,GO:0039536,negative regulation of RIG-I signaling pathway,M1,1,0
+1,-2.3,GO:0046641,positive regulation of alpha-beta T cell proliferation,M1,1,0
+1,-5.4,GO:0071354,cellular response to interleukin-6,M1,1,0
+1,-2.5,GO:0071223,cellular response to lipoteichoic acid,M1,1,0
+1,-2.7,GO:0010830,regulation of myotube differentiation,M1,1,0
+1,-2.7,GO:0044042,glucan metabolic process,M1,1,0
+1,-2.7,GO:0032869,cellular response to insulin stimulus,M1,1,0
+1,-2.2,GO:0031293,membrane protein intracellular domain proteolysis,M1,1,0
+1,-6.4,hsa05140,Leishmaniasis,M1,1,0
+1,-11,GO:0032944,regulation of mononuclear cell proliferation,M1,1,0
+1,-3,GO:0045582,positive regulation of T cell differentiation,M1,1,0
+1,-3.5,GO:0042102,positive regulation of T cell proliferation,M1,1,0
+1,-3.7,WP2034,Leptin signaling,M1,1,0
+1,-2.8,WP4479,Suppression of HMGB1 mediated inflammation by THBD,M1,1,0
+1,-2.9,GO:0035148,tube formation,M1,1,0
+1,-2.3,GO:0015698,inorganic anion transport,M1,1,0
+1,-2.3,GO:0055094,response to lipoprotein particle,M1,1,0
+1,-6.7,R-HSA-166016,Toll Like Receptor 4 (TLR4) Cascade,M1,1,0
+1,-2.7,GO:0033157,regulation of intracellular protein transport,M1,1,0
+1,-2.4,GO:0045921,positive regulation of exocytosis,M1,1,0
+1,-12,GO:0060627,regulation of vesicle-mediated transport,M1,1,0
+1,-5.6,R-HSA-948021,Transport to the Golgi and subsequent modification,M1,1,0
+1,-2.3,WP5355,Metabolic epileptic disorders,M1,1,0
+1,-4.1,R-HSA-2871837,FCERI mediated NF-kB activation,M1,1,0
+1,-2.2,WP5494,Tyrosine kinase inhibitors in glioblastoma,M1,1,0
+1,-5,GO:0048193,Golgi vesicle transport,M1,1,0
+1,-7.8,GO:0050764,regulation of phagocytosis,M1,1,0
+1,-3.1,GO:0002484,antigen processing and presentation of endogenous peptide antigen via MHC class I via ER pathway,M1,1,0
+1,-2.7,GO:1902905,positive regulation of supramolecular fiber organization,M1,1,0
+1,-2.3,R-HSA-202670,ERKs are inactivated,M1,1,0
+1,-49,R-HSA-6798695,Neutrophil degranulation,M1,1,0
+1,-3.2,WP3879,4 hydroxytamoxifen dexamethasone and retinoic acids regulation of p27 expression,M1,1,0
+1,-3.8,GO:1903707,negative regulation of hemopoiesis,M1,1,0
+1,-3.1,GO:0045621,positive regulation of lymphocyte differentiation,M1,1,0
+1,-4.1,M8,PID ENDOTHELIN PATHWAY,M1,1,0
+1,-2,GO:0051147,regulation of muscle cell differentiation,M1,1,0
+1,-2.4,R-HSA-204005,COPII-mediated vesicle transport,M1,1,0
+1,-2.8,hsa04657,IL-17 signaling pathway,M1,1,0
+1,-18,GO:0050865,regulation of cell activation,M1,1,0
+1,-3,GO:0002446,neutrophil mediated immunity,M1,1,0
+1,-4.7,hsa04066,HIF-1 signaling pathway,M1,1,0
+1,-2.1,GO:0098771,inorganic ion homeostasis,M1,1,0
+1,-2.3,R-HSA-425407,SLC-mediated transmembrane transport,M1,1,0
+1,-4.3,R-HSA-9664417,Leishmania phagocytosis,M1,1,0
+1,-6.2,R-HSA-168176,Toll Like Receptor 5 (TLR5) Cascade,M1,1,0
+1,-2,M5193,SIG CHEMOTAXIS,M1,1,0
+1,-5.1,GO:0001909,leukocyte mediated cytotoxicity,M1,1,0
+1,-2.6,R-HSA-5678895,Defective CFTR causes cystic fibrosis,M1,1,0
+1,-5,GO:0043030,regulation of macrophage activation,M1,1,0
+1,-3.1,R-HSA-9855142,Cellular responses to mechanical stimuli,M1,1,0
+1,-2.3,GO:0034440,lipid oxidation,M1,1,0
+1,-2.8,GO:0051140,regulation of NK T cell proliferation,M1,1,0
+1,-10,R-HSA-913531,Interferon Signaling,M1,1,0
+1,-4.6,R-HSA-391251,Protein folding,M1,1,0
+1,-4,GO:0022411,cellular component disassembly,M1,1,0
+1,-3.6,GO:0010575,positive regulation of vascular endothelial growth factor production,M1,1,0
+1,-3.6,GO:0016241,regulation of macroautophagy,M1,1,0
+1,-2.3,WP35,G protein signaling,M1,1,0
+1,-12,GO:0031349,positive regulation of defense response,M1,1,0
+1,-2.1,GO:0170062,nutrient storage,M1,1,0
+1,-2,GO:0061136,regulation of proteasomal protein catabolic process,M1,1,0
+1,-2.4,R-HSA-109606,Intrinsic Pathway for Apoptosis,M1,1,0
+1,-4.5,GO:0030168,platelet activation,M1,1,0
+1,-2.3,GO:0140894,endolysosomal toll-like receptor signaling pathway,M1,1,0
+1,-2.2,R-HSA-6811558,"PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling",M1,1,0
+1,-2.3,GO:0000422,autophagy of mitochondrion,M1,1,0
+1,-2.4,R-HSA-8956321,Nucleotide salvage,M1,1,0
+1,-4,GO:0045069,regulation of viral genome replication,M1,1,0
+1,-4.2,R-HSA-5688426,Deubiquitination,M1,1,0
+1,-4.5,GO:0050671,positive regulation of lymphocyte proliferation,M1,1,0
+1,-2.8,GO:0035962,response to interleukin-13,M1,1,0
+1,-5.4,WP4936,Perturbations to host cell autophagy induced by SARS CoV 2 proteins,M1,1,0
+1,-2.2,R-HSA-2644603,Signaling by NOTCH1 in Cancer,M1,1,0
+1,-6.3,GO:0005975,carbohydrate metabolic process,M1,1,0
+1,-3.1,GO:0072348,sulfur compound transport,M1,1,0
+1,-3.2,GO:0030838,positive regulation of actin filament polymerization,M1,1,0
+1,-2.3,GO:0072526,pyridine-containing compound catabolic process,M1,1,0
+1,-2.9,WP5043,Pentose phosphate pathway in senescent cells,M1,1,0
+1,-2.8,hsa04912,GnRH signaling pathway,M1,1,0
+1,-3.3,GO:0051668,localization within membrane,M1,1,0
+1,-4.4,R-HSA-6807878,COPI-mediated anterograde transport,M1,1,0
+1,-3.8,R-HSA-983170,"Antigen Presentation: Folding, assembly and peptide loading of class I MHC",M1,1,0
+1,-2.6,M15,PID LYSOPHOSPHOLIPID PATHWAY,M1,1,0
+1,-10,GO:0002757,immune response-activating signaling pathway,M1,1,0
+1,-2.3,R-HSA-1663150,The activation of arylsulfatases,M1,1,0
+1,-5.5,GO:0042269,regulation of natural killer cell mediated cytotoxicity,M1,1,0
+1,-8.1,GO:0042063,gliogenesis,M1,1,0
+1,-3.6,GO:0019885,antigen processing and presentation of endogenous peptide antigen via MHC class I,M1,1,0
+1,-2.2,R-HSA-2894858,Signaling by NOTCH1 HD+PEST Domain Mutants in Cancer,M1,1,0
+1,-2.8,R-HSA-450531,Regulation of mRNA stability by proteins that bind AU-rich elements,M1,1,0
+1,-2.9,GO:0009620,response to fungus,M1,1,0
+1,-3.3,GO:0046942,carboxylic acid transport,M1,1,0
+1,-2.2,R-HSA-162658,Golgi Cisternae Pericentriolar Stack Reorganization,M1,1,0
+1,-4.1,GO:0009612,response to mechanical stimulus,M1,1,0
+1,-2.4,GO:1900426,positive regulation of defense response to bacterium,M1,1,0
+1,-2.6,GO:0006739,NADP+ metabolic process,M1,1,0
+1,-4.2,GO:0031344,regulation of cell projection organization,M1,1,0
+1,-3.3,WP2018,RANKL RANK signaling,M1,1,0
+1,-4,GO:0044282,small molecule catabolic process,M1,1,0
+1,-2.7,GO:0014823,response to activity,M1,1,0
+1,-2.9,GO:0045444,fat cell differentiation,M1,1,0
+1,-4.5,WP51,Regulation of actin cytoskeleton,M1,1,0
+1,-4.3,R-HSA-9649948,Signaling downstream of RAS mutants,M1,1,0
+1,-3,hsa04151,PI3K-Akt signaling pathway,M1,1,0
+1,-2.6,GO:0030167,proteoglycan catabolic process,M1,1,0
+1,-5.4,WP4754,IL18 signaling,M1,1,0
+1,-3.1,hsa04722,Neurotrophin signaling pathway,M1,1,0
+1,-7.9,GO:0032945,negative regulation of mononuclear cell proliferation,M1,1,0
+1,-5.2,GO:0032271,regulation of protein polymerization,M1,1,0
+1,-6.2,GO:0034612,response to tumor necrosis factor,M1,1,0
+1,-2,GO:0045717,negative regulation of fatty acid biosynthetic process,M1,1,0
+1,-5,GO:0070665,positive regulation of leukocyte proliferation,M1,1,0
+1,-3.3,WP5473,Cytokine cytokine receptor interaction,M1,1,0
+1,-2.2,GO:1903053,regulation of extracellular matrix organization,M1,1,0
+1,-2.3,R-HSA-8979227,Triglyceride metabolism,M1,1,0
+1,-6.7,GO:0032680,regulation of tumor necrosis factor production,M1,1,0
+1,-3.1,R-HSA-9607240,FLT3 Signaling,M1,1,0
+1,-3.1,GO:0071827,plasma lipoprotein particle organization,M1,1,0
+1,-4.9,GO:0050817,coagulation,M1,1,0
+1,-3.5,GO:0048525,negative regulation of viral process,M1,1,0
+1,-2.2,R-HSA-9660826,Purinergic signaling in leishmaniasis infection,M1,1,0
+1,-2.7,GO:0009409,response to cold,M1,1,0
+1,-3,GO:0002428,antigen processing and presentation of peptide antigen via MHC class Ib,M1,1,0
+1,-3.6,GO:1902904,negative regulation of supramolecular fiber organization,M1,1,0
+1,-2.4,M1315,SIG PIP3 SIGNALING IN B LYMPHOCYTES,M1,1,0
+1,-2,GO:0030307,positive regulation of cell growth,M1,1,0
+1,-5.2,GO:0006468,protein phosphorylation,M1,1,0
+1,-6.5,GO:0042130,negative regulation of T cell proliferation,M1,1,0
+1,-2.2,GO:0002756,MyD88-independent toll-like receptor signaling pathway,M1,1,0
+1,-3.3,WP2865,IL1 and megakaryocytes in obesity,M1,1,0
+1,-2.5,GO:0046850,regulation of bone remodeling,M1,1,0
+1,-3.3,R-HSA-437239,Recycling pathway of L1,M1,1,0
+1,-2.6,GO:0046637,regulation of alpha-beta T cell differentiation,M1,1,0
+1,-2.2,R-HSA-937039,IRAK1 recruits IKK complex,M1,1,0
+1,-3.4,R-HSA-5684996,MAPK1/MAPK3 signaling,M1,1,0
+1,-2.2,GO:0046031,ADP metabolic process,M1,1,0
+1,-13,GO:0030029,actin filament-based process,M1,1,0
+1,-5.1,hsa05146,Amoebiasis,M1,1,0
+1,-4.3,hsa04919,Thyroid hormone signaling pathway,M1,1,0
+1,-2.2,GO:0015801,aromatic amino acid transport,M1,1,0
+1,-3.5,R-HSA-6783783,Interleukin-10 signaling,M1,1,0
+1,-7.6,GO:0042110,T cell activation,M1,1,0
+1,-2.8,GO:0048667,cell morphogenesis involved in neuron differentiation,M1,1,0
+1,-3.6,GO:0090322,regulation of superoxide metabolic process,M1,1,0
+1,-2.1,GO:2000516,"positive regulation of CD4-positive, alpha-beta T cell activation",M1,1,0
+1,-6.9,GO:0007229,integrin-mediated signaling pathway,M1,1,0
+1,-2.7,GO:0150077,regulation of neuroinflammatory response,M1,1,0
+1,-2.9,GO:0061484,hematopoietic stem cell homeostasis,M1,1,0
+1,-2.2,M185,PID ALK1 PATHWAY,M1,1,0
+1,-9,WP5158,Urotensin II mediated signaling,M1,1,0
+1,-2.4,R-HSA-1483257,Phospholipid metabolism,M1,1,0
+1,-5.4,WP5293,Acute myeloid leukemia,M1,1,0
+1,-5.7,GO:0002532,production of molecular mediator involved in inflammatory response,M1,1,0
+1,-2.9,GO:2001238,positive regulation of extrinsic apoptotic signaling pathway,M1,1,0
+1,-2.4,GO:0002433,immune response-regulating cell surface receptor signaling pathway involved in phagocytosis,M1,1,0
+1,-2.3,GO:0032291,axon ensheathment in central nervous system,M1,1,0
+1,-2.3,GO:0009181,purine ribonucleoside diphosphate catabolic process,M1,1,0
+1,-6.3,GO:0007264,small GTPase-mediated signal transduction,M1,1,0
+1,-4.7,GO:0043269,regulation of monoatomic ion transport,M1,1,0
+1,-2.3,WP3391,Senescence associated secretory phenotype SASP,M1,1,0
+1,-2,GO:0034250,positive regulation of amide metabolic process,M1,1,0
+1,-2.9,GO:0006163,purine nucleotide metabolic process,M1,1,0
+1,-2.4,hsa04727,GABAergic synapse,M1,1,0
+1,-2.9,GO:0043085,positive regulation of catalytic activity,M1,1,0
+1,-3.5,WP4481,Resistin as a regulator of inflammation,M1,1,0
+1,-2.7,GO:0048858,cell projection morphogenesis,M1,1,0
+1,-2.8,WP4301,Inhibition of exosome biogenesis and secretion by manumycin A in CRPC cells,M1,1,0
+1,-3.1,GO:0019318,hexose metabolic process,M1,1,0
+1,-3.6,M275,PID ALPHA SYNUCLEIN PATHWAY,M1,1,0
+1,-2.2,GO:0006012,galactose metabolic process,M1,1,0
+1,-2.3,R-HSA-9637687,Suppression of phagosomal maturation,M1,1,0
+1,-3.1,GO:0002286,T cell activation involved in immune response,M1,1,0
+1,-2.1,hsa04370,VEGF signaling pathway,M1,1,0
+1,-4.8,GO:0007599,hemostasis,M1,1,0
+1,-2.8,WP4577,Neurodegeneration with brain iron accumulation NBIA subtypes pathway,M1,1,0
+1,-2.2,WP4205,MET in type 1 papillary renal cell carcinoma,M1,1,0
+1,-3.4,hsa04658,Th1 and Th2 cell differentiation,M1,1,0
+1,-10,GO:0030316,osteoclast differentiation,M1,1,0
+1,-2.6,M28,PID IL4 2PATHWAY,M1,1,0
+1,-3.1,WP2882,Nuclear receptors meta pathway,M1,1,0
+1,-3.8,GO:0043434,response to peptide hormone,M1,1,0
+1,-2.3,GO:0006896,Golgi to vacuole transport,M1,1,0
+1,-7,R-HSA-168138,Toll Like Receptor 9 (TLR9) Cascade,M1,1,0
+1,-2.1,GO:0006516,glycoprotein catabolic process,M1,1,0
+1,-3.9,GO:0045657,positive regulation of monocyte differentiation,M1,1,0
+1,-2.5,GO:0042327,positive regulation of phosphorylation,M1,1,0
+1,-8.8,GO:0051251,positive regulation of lymphocyte activation,M1,1,0
+1,-2.2,WP4564,Neural crest cell migration during development,M1,1,0
+1,-2.6,GO:0070301,cellular response to hydrogen peroxide,M1,1,0
+1,-3.3,R-HSA-114604,GPVI-mediated activation cascade,M1,1,0
+1,-7.5,R-HSA-181438,Toll Like Receptor 2 (TLR2) Cascade,M1,1,0
+1,-2.3,GO:0016311,dephosphorylation,M1,1,0
+1,-2.5,GO:0035810,positive regulation of urine volume,M1,1,0
+1,-3.5,GO:0050765,negative regulation of phagocytosis,M1,1,0
+1,-5,GO:0010959,regulation of metal ion transport,M1,1,0
+1,-2.3,R-HSA-975110,TRAF6 mediated IRF7 activation in TLR7/8 or 9 signaling,M1,1,0
+1,-2.3,GO:0034340,response to type I interferon,M1,1,0
+1,-2.7,M242,PID AURORA A PATHWAY,M1,1,0
+1,-4,WP3651,Pathways affected in adenoid cystic carcinoma,M1,1,0
+1,-2.1,GO:0070613,regulation of protein processing,M1,1,0
+1,-3.4,WP183,Proteasome degradation,M1,1,0
+1,-2,GO:0006611,protein export from nucleus,M1,1,0
+1,-2.7,R-HSA-187037,Signaling by NTRK1 (TRKA),M1,1,0
+1,-6.3,GO:0002716,negative regulation of natural killer cell mediated immunity,M1,1,0
+1,-2.4,GO:0090200,positive regulation of release of cytochrome c from mitochondria,M1,1,0
+1,-8.3,GO:0008285,negative regulation of cell population proliferation,M1,1,0
+1,-4.8,WP5434,Cancer pathways,M1,1,0
+1,-2.4,GO:0010876,lipid localization,M1,1,0
+1,-3.1,R-HSA-1500931,Cell-Cell communication,M1,1,0
+1,-2.1,GO:1990849,vacuolar localization,M1,1,0
+1,-7.2,GO:0030100,regulation of endocytosis,M1,1,0
+1,-4,GO:1904151,positive regulation of microglial cell mediated cytotoxicity,M1,1,0
+1,-3.3,GO:0046328,regulation of JNK cascade,M1,1,0
+1,-6.3,M99,PID TXA2PATHWAY,M1,1,0
+1,-10,GO:1902105,regulation of leukocyte differentiation,M1,1,0
+1,-2.7,hsa05160,Hepatitis C,M1,1,0
+1,-7.8,R-HSA-2262752,Cellular responses to stress,M1,1,0
+1,-4.4,hsa05230,Central carbon metabolism in cancer,M1,1,0
+1,-2.8,GO:0120039,plasma membrane bounded cell projection morphogenesis,M1,1,0
+1,-5.5,R-HSA-195258,RHO GTPase Effectors,M1,1,0
+1,-6.9,hsa05205,Proteoglycans in cancer,M1,1,0
+1,-3.9,GO:2000146,negative regulation of cell motility,M1,1,0
+1,-2.9,GO:0032273,positive regulation of protein polymerization,M1,1,0
+1,-2.1,R-HSA-174178,APC/C:Cdh1 mediated degradation of Cdc20 and other APC/C:Cdh1 targeted proteins in late mitosis/early G1,M1,1,0
+1,-4.3,WP2037,Prolactin signaling,M1,1,0
+1,-3.7,R-HSA-9656223,Signaling by RAF1 mutants,M1,1,0
+1,-2.9,GO:0032753,positive regulation of interleukin-4 production,M1,1,0
+1,-2.2,WP75,Toll like receptor signaling,M1,1,0
+1,-8.9,GO:0042129,regulation of T cell proliferation,M1,1,0
+1,-3.7,R-HSA-9759194,Nuclear events mediated by NFE2L2,M1,1,0
+1,-5.2,GO:0002218,activation of innate immune response,M1,1,0
+1,-2.8,M281,PID FAK PATHWAY,M1,1,0
+1,-3.8,WP4298,Acute viral myocarditis,M1,1,0
+1,-2.2,GO:0072538,T-helper 17 type immune response,M1,1,0
+1,-2.3,GO:0043271,negative regulation of monoatomic ion transport,M1,1,0
+1,-3.7,M238,PID THROMBIN PAR1 PATHWAY,M1,1,0
+1,-2.4,GO:0033619,membrane protein proteolysis,M1,1,0
+1,-3.7,GO:0061572,actin filament bundle organization,M1,1,0
+1,-3.4,M270,PID MAPK TRK PATHWAY,M1,1,0
+1,-3.8,hsa04210,Apoptosis,M1,1,0
+1,-7.4,GO:0071222,cellular response to lipopolysaccharide,M1,1,0
+1,-2.6,WP4300,Extracellular vesicles in the crosstalk of cardiac cells,M1,1,0
+1,-7.8,GO:0002263,cell activation involved in immune response,M1,1,0
+1,-2.1,GO:0006606,protein import into nucleus,M1,1,0
+1,-3.4,R-HSA-198725,Nuclear Events (kinase and transcription factor activation),M1,1,0
+1,-2.4,WP3849,MAPK and NFkB signaling inhibited by Yersinia YopJ,M1,1,0
+1,-3.3,GO:0045669,positive regulation of osteoblast differentiation,M1,1,0
+1,-6.5,GO:1903555,regulation of tumor necrosis factor superfamily cytokine production,M1,1,0
+1,-3,R-HSA-391160,Signal regulatory protein family interactions,M1,1,0
+1,-4.7,GO:0035455,response to interferon-alpha,M1,1,0
+1,-6.2,R-HSA-168142,Toll Like Receptor 10 (TLR10) Cascade,M1,1,0
+1,-2.8,GO:0038129,ERBB3 signaling pathway,M1,1,0
+1,-3.4,GO:0001774,microglial cell activation,M1,1,0
+1,-3.1,WP3303,RAC1 PAK1 p38 MMP2 pathway,M1,1,0
+1,-2.7,hsa04930,Type II diabetes mellitus,M1,1,0
+1,-2.3,GO:0044092,negative regulation of molecular function,M1,1,0
+1,-2.5,WP3617,Photodynamic therapy induced NF kB survival signaling,M1,1,0
+1,-2,WP4016,DNA IR damage and cellular response via ATR,M1,1,0
+1,-2.4,GO:0016331,morphogenesis of embryonic epithelium,M1,1,0
+1,-4.2,R-HSA-1222556,ROS and RNS production in phagocytes,M1,1,0
+1,-5.4,GO:0032870,cellular response to hormone stimulus,M1,1,0
+1,-2.1,GO:0047484,regulation of response to osmotic stress,M1,1,0
+1,-3.6,GO:0002823,negative regulation of adaptive immune response based on somatic recombination of immune receptors built from immunoglobulin superfamily domains,M1,1,0
+1,-5.5,GO:0002758,innate immune response-activating signaling pathway,M1,1,0
+1,-7.9,hsa04613,Neutrophil extracellular trap formation,M1,1,0
+1,-13,GO:0006914,autophagy,M1,1,0
+1,-6.2,R-HSA-975871,MyD88 cascade initiated on plasma membrane,M1,1,0
+1,-2.7,GO:0005977,glycogen metabolic process,M1,1,0
+1,-3.2,GO:0002431,Fc receptor mediated stimulatory signaling pathway,M1,1,0
+1,-2.5,GO:0016054,organic acid catabolic process,M1,1,0
+1,-2.5,GO:1904951,positive regulation of establishment of protein localization,M1,1,0
+1,-2.1,GO:0002637,regulation of immunoglobulin production,M1,1,0
+1,-6.9,R-HSA-9013148,CDC42 GTPase cycle,M1,1,0
+1,-2.5,GO:2001236,regulation of extrinsic apoptotic signaling pathway,M1,1,0
+1,-9.4,GO:0002573,myeloid leukocyte differentiation,M1,1,0
+1,-3.7,hsa05134,Legionellosis,M1,1,0
+1,-3.5,GO:0002460,adaptive immune response based on somatic recombination of immune receptors built from immunoglobulin superfamily domains,M1,1,0
+1,-2.2,R-HSA-389960,Formation of tubulin folding intermediates by CCT/TriC,M1,1,0
+1,-2.4,GO:1903573,negative regulation of response to endoplasmic reticulum stress,M1,1,0
+1,-4.3,GO:0051174,regulation of phosphorus metabolic process,M1,1,0
+1,-2.7,M8626,SIG BCR SIGNALING PATHWAY,M1,1,0
+1,-2.8,R-HSA-9009391,Extra-nuclear estrogen signaling,M1,1,0
+1,-2,GO:0018193,peptidyl-amino acid modification,M1,1,0
+1,-6.7,WP3945,TYROBP causal network in microglia,M1,1,0
+1,-2.2,R-HSA-983705,Signaling by the B Cell Receptor (BCR),M1,1,0
+1,-5.5,GO:0015823,phenylalanine transport,M1,1,0
+1,-4.4,GO:0032722,positive regulation of chemokine production,M1,1,0
+1,-3.3,GO:0010803,regulation of tumor necrosis factor-mediated signaling pathway,M1,1,0
+1,-3.1,hsa04664,Fc epsilon RI signaling pathway,M1,1,0
+1,-3.2,GO:0046339,diacylglycerol metabolic process,M1,1,0
+1,-4.9,GO:0010720,positive regulation of cell development,M1,1,0
+1,-4.8,GO:0050729,positive regulation of inflammatory response,M1,1,0
+1,-4,hsa05169,Epstein-Barr virus infection,M1,1,0
+1,-6.5,hsa05170,Human immunodeficiency virus 1 infection,M1,1,0
+1,-2.3,GO:0098926,postsynaptic signal transduction,M1,1,0
+1,-4.5,M144,PID CERAMIDE PATHWAY,M1,1,0
+1,-3.2,M231,PID KIT PATHWAY,M1,1,0
+1,-3.4,hsa05212,Pancreatic cancer,M1,1,0
+1,-3.7,R-HSA-1433557,Signaling by SCF-KIT,M1,1,0
+1,-6.2,R-HSA-166166,MyD88-independent TLR4 cascade,M1,1,0
+1,-3.5,GO:0002357,defense response to tumor cell,M1,1,0
+1,-2.4,R-HSA-209543,p75NTR recruits signalling complexes,M1,1,0
+1,-15,GO:0002703,regulation of leukocyte mediated immunity,M1,1,0
+1,-2.6,WP5490,Inhibition of GNAQ regulated signaling in uveal melanoma,M1,1,0
+1,-5.2,GO:1902107,positive regulation of leukocyte differentiation,M1,1,0
+1,-3.1,GO:0001916,positive regulation of T cell mediated cytotoxicity,M1,1,0
+1,-2.2,GO:0006790,sulfur compound metabolic process,M1,1,0
+1,-2.4,GO:0032677,regulation of interleukin-8 production,M1,1,0
+1,-3.8,GO:0002250,adaptive immune response,M1,1,0
+1,-3.4,R-HSA-2029482,Regulation of actin dynamics for phagocytic cup formation,M1,1,0
+1,-3.2,GO:0010975,regulation of neuron projection development,M1,1,0
+1,-3.3,GO:0070434,positive regulation of nucleotide-binding oligomerization domain containing 2 signaling pathway,M1,1,0
+1,-3.9,WP5422,IL19 signaling,M1,1,0
+1,-3.9,GO:0007039,protein catabolic process in the vacuole,M1,1,0
+1,-2.3,GO:0071404,cellular response to low-density lipoprotein particle stimulus,M1,1,0
+1,-2.7,GO:0007169,cell surface receptor protein tyrosine kinase signaling pathway,M1,1,0
+1,-11,GO:0050866,negative regulation of cell activation,M1,1,0
+1,-3.8,GO:0030641,regulation of cellular pH,M1,1,0
+1,-2.9,GO:0002246,wound healing involved in inflammatory response,M1,1,0
+1,-2.2,R-HSA-2644606,Constitutive Signaling by NOTCH1 PEST Domain Mutants,M1,1,0
+1,-2.1,R-HSA-5669034,TNFs bind their physiological receptors,M1,1,0
+1,-2.8,GO:0045620,negative regulation of lymphocyte differentiation,M1,1,0
+1,-3.8,M278,PID RAC1 PATHWAY,M1,1,0
+1,-2.1,M1718,SIG IL4RECEPTOR IN B LYPHOCYTES,M1,1,0
+1,-2,GO:0046631,alpha-beta T cell activation,M1,1,0
+1,-5.7,GO:0019882,antigen processing and presentation,M1,1,0
+1,-2.8,R-HSA-8854214,TBC/RABGAPs,M1,1,0
+1,-18,GO:0002697,regulation of immune effector process,M1,1,0
+1,-3,GO:0034103,regulation of tissue remodeling,M1,1,0
+1,-2.4,GO:0038094,Fc-gamma receptor signaling pathway,M1,1,0
+1,-2.6,R-HSA-389958,Cooperation of Prefoldin and TriC/CCT  in actin and tubulin folding,M1,1,0
+1,-5.8,hsa05142,Chagas disease,M1,1,0
+1,-4.6,GO:0042098,T cell proliferation,M1,1,0
+1,-2.1,GO:0010574,regulation of vascular endothelial growth factor production,M1,1,0
+1,-2.6,hsa05231,Choline metabolism in cancer,M1,1,0
+1,-2.1,R-HSA-6811434,COPI-dependent Golgi-to-ER retrograde traffic,M1,1,0
+1,-3.9,WP536,Calcium regulation in cardiac cells,M1,1,0
+1,-6.6,GO:1903557,positive regulation of tumor necrosis factor superfamily cytokine production,M1,1,0
+1,-5,GO:0070647,protein modification by small protein conjugation or removal,M1,1,0
+1,-2.6,R-HSA-157118,Signaling by NOTCH,M1,1,0
+1,-2.2,R-HSA-9664424,Cell recruitment (pro-inflammatory response),M1,1,0
+1,-6.9,M7,PID FCER1 PATHWAY,M1,1,0
+1,-2.2,GO:1902001,fatty acid transmembrane transport,M1,1,0
+1,-2.9,R-HSA-1660662,Glycosphingolipid metabolism,M1,1,0
+1,-2.9,hsa04060,Cytokine-cytokine receptor interaction,M1,1,0
+1,-3.1,GO:0061564,axon development,M1,1,0
+1,-2.2,GO:0051896,regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction,M1,1,0
+1,-4.8,GO:1903530,regulation of secretion by cell,M1,1,0
+1,-3.6,GO:1904149,regulation of microglial cell mediated cytotoxicity,M1,1,0
+1,-2,GO:0046006,regulation of activated T cell proliferation,M1,1,0
+1,-3,R-HSA-2132295,MHC class II antigen presentation,M1,1,0
+1,-2.8,R-HSA-8849469,PTK6 Regulates RTKs and Their Effectors AKT1 and DOK1,M1,1,0
+1,-2.5,GO:0006906,vesicle fusion,M1,1,0
+1,-2.4,GO:0051701,biological process involved in interaction with host,M1,1,0
+1,-14,R-HSA-9716542,"Signaling by Rho GTPases, Miro GTPases and RHOBTB3",M1,1,0
+1,-2.8,M106,PID HNF3B PATHWAY,M1,1,0
+1,-2.7,GO:0032663,regulation of interleukin-2 production,M1,1,0
+1,-3.3,GO:2001198,regulation of dendritic cell differentiation,M1,1,0
+1,-2.5,GO:0006907,pinocytosis,M1,1,0
+1,-2.3,R-HSA-9931269,AMPK-induced ERAD and lysosome mediated degradation of PD-L1(CD274),M1,1,0
+1,-3,WP231,TNF alpha signaling,M1,1,0
+1,-3.6,GO:0001841,neural tube formation,M1,1,0
+1,-2.4,R-HSA-70635,Urea cycle,M1,1,0
+1,-2.5,WP4141,PI3K AKT mTOR vitamin D3 signaling,M1,1,0
+1,-3,GO:0005996,monosaccharide metabolic process,M1,1,0
+1,-5.7,GO:0048872,homeostasis of number of cells,M1,1,0
+1,-2.8,GO:0038133,ERBB2-ERBB3 signaling pathway,M1,1,0
+1,-5.1,WP5269,Genetic causes of porto sinusoidal vascular disease,M1,1,0
+1,-2.3,R-HSA-9013423,RAC3 GTPase cycle,M1,1,0
+1,-4.1,WP1449,Regulation of toll like receptor signaling,M1,1,0
+1,-4.1,hsa04931,Insulin resistance,M1,1,0
+1,-2.4,R-HSA-9637690,Response of Mtb to phagocytosis,M1,1,0
+1,-2.5,GO:0055080,monoatomic cation homeostasis,M1,1,0
+1,-3.5,M68,PID RHOA REG PATHWAY,M1,1,0
+1,-6.7,GO:0002720,positive regulation of cytokine production involved in immune response,M1,1,0
+1,-4.1,GO:1990778,protein localization to cell periphery,M1,1,0
+1,-5,R-HSA-9700206,Signaling by ALK in cancer,M1,1,0
+1,-14,hsa04380,Osteoclast differentiation,M1,1,0
+1,-4.3,GO:0033209,tumor necrosis factor-mediated signaling pathway,M1,1,0
+1,-4.2,WP5072,Modulators of TCR signaling and T cell activation,M1,1,0
+1,-4.9,WP5083,Neuroinflammation and glutamatergic signaling,M1,1,0
+1,-2.7,GO:0014015,positive regulation of gliogenesis,M1,1,0
+1,-5,GO:0070741,response to interleukin-6,M1,1,0
+1,-3.7,R-HSA-1236977,Endosomal/Vacuolar pathway,M1,1,0
+1,-5.2,GO:0062207,regulation of pattern recognition receptor signaling pathway,M1,1,0
+1,-2.6,R-HSA-418217,G beta:gamma signalling through PLC beta,M1,1,0
+1,-2.2,GO:0043302,positive regulation of leukocyte degranulation,M1,1,0
+1,-4.4,R-HSA-448424,Interleukin-17 signaling,M1,1,0
+1,-2.9,WP4462,Platelet mediated interactions with vascular and circulating cells,M1,1,0
+1,-3.1,GO:0015827,tryptophan transport,M1,1,0
+1,-3.6,GO:0045806,negative regulation of endocytosis,M1,1,0
+1,-2.2,GO:0010642,negative regulation of platelet-derived growth factor receptor signaling pathway,M1,1,0
+1,-2.8,R-HSA-193704,p75 NTR receptor-mediated signalling,M1,1,0
+1,-2.7,GO:0006873,intracellular monoatomic ion homeostasis,M1,1,0
+1,-4.1,GO:0051056,regulation of small GTPase mediated signal transduction,M1,1,0
+1,-2.7,hsa04136,Autophagy - other,M1,1,0
+1,-2.9,GO:0046777,protein autophosphorylation,M1,1,0
+1,-2.1,WP4540,Hippo signaling regulation,M1,1,0
+1,-2.3,R-HSA-8939211,ESR-mediated signaling,M1,1,0
+1,-2.1,R-HSA-9604323,Negative regulation of NOTCH4 signaling,M1,1,0
+1,-2.5,hsa04935,"Growth hormone synthesis, secretion and action",M1,1,0
+1,-2.1,R-HSA-202424,Downstream TCR signaling,M1,1,0
+1,-2.7,R-HSA-450282,MAPK targets/ Nuclear events mediated by MAP kinases,M1,1,0
+1,-2.4,R-HSA-9634600,"Regulation of glycolysis by fructose 2,6-bisphosphate metabolism",M1,1,0
+1,-2.6,R-HSA-190828,Gap junction trafficking,M1,1,0
+1,-4.7,GO:0002283,neutrophil activation involved in immune response,M1,1,0
+1,-2.6,GO:0001666,response to hypoxia,M1,1,0
+1,-4.7,WP304,Kit receptor signaling,M1,1,0
+1,-3,WP5087,Pleural mesothelioma,M1,1,0
+1,-2.6,WP2815,Mammary gland development involution stage 4 of 4,M1,1,0
+1,-7.2,GO:0042060,wound healing,M1,1,0
+1,-5.4,GO:0048002,antigen processing and presentation of peptide antigen,M1,1,0
+1,-4.1,hsa05161,Hepatitis B,M1,1,0
+1,-2.6,GO:0045622,regulation of T-helper cell differentiation,M1,1,0
+1,-3.8,WP5541,BDNF signaling in neurodevelopment,M1,1,0
+1,-9.2,R-HSA-199991,Membrane Trafficking,M1,1,0
+1,-3.2,GO:0010498,proteasomal protein catabolic process,M1,1,0
+1,-2.8,GO:0070206,protein trimerization,M1,1,0
+1,-15,R-HSA-109582,Hemostasis,M1,1,0
+1,-2.1,hsa01522,Endocrine resistance,M1,1,0
+1,-2.3,R-HSA-204998,"Cell death signalling via NRAGE, NRIF and NADE",M1,1,0
+1,-3.9,GO:1901184,regulation of ERBB signaling pathway,M1,1,0
+1,-5.7,GO:0043009,chordate embryonic development,M1,1,0
+1,-3.7,GO:2001185,"regulation of CD8-positive, alpha-beta T cell activation",M1,1,0
+1,-8.7,R-HSA-422475,Axon guidance,M1,1,0
+1,-2.5,GO:0043433,negative regulation of DNA-binding transcription factor activity,M1,1,0
+1,-3.4,R-HSA-9664433,Leishmania parasite growth and survival,M1,1,0
+1,-2.5,R-HSA-157858,Gap junction trafficking and regulation,M1,1,0
+1,-2.9,GO:0035590,purinergic nucleotide receptor signaling pathway,M1,1,0
+1,-2,GO:0007249,canonical NF-kappaB signal transduction,M1,1,0
+1,-2.1,WP3851,TLR4 signaling and tolerance,M1,1,0
+1,-4.3,hsa04015,Rap1 signaling pathway,M1,1,0
+1,-2.5,GO:0045581,negative regulation of T cell differentiation,M1,1,0
+1,-2.2,GO:0043603,amide metabolic process,M1,1,0
+1,-2.4,GO:0051091,positive regulation of DNA-binding transcription factor activity,M1,1,0
+1,-4.3,M166,PID ATF2 PATHWAY,M1,1,0
+1,-2.4,WP5538,Atopic dermatitis mechanism and therapies,M1,1,0
+1,-2.8,GO:0072175,epithelial tube formation,M1,1,0
+1,-2.4,GO:1904178,negative regulation of adipose tissue development,M1,1,0
+1,-5.7,GO:0051258,protein polymerization,M1,1,0
+1,-2.1,GO:0070424,"regulation of nucleotide-binding domain, leucine rich repeat containing receptor signaling pathway",M1,1,0
+1,-3,GO:1903054,negative regulation of extracellular matrix organization,M1,1,0
+1,-2.8,R-HSA-2559584,Formation of Senescence-Associated Heterochromatin Foci (SAHF),M1,1,0
+1,-3.6,R-HSA-1980143,Signaling by NOTCH1,M1,1,0
+1,-2.4,GO:0045922,negative regulation of fatty acid metabolic process,M1,1,0
+1,-7.7,R-HSA-166058,MyD88:MAL(TIRAP) cascade initiated on plasma membrane,M1,1,0
+1,-4.9,GO:0060907,positive regulation of macrophage cytokine production,M1,1,0
+1,-2.4,GO:1905953,negative regulation of lipid localization,M1,1,0
+1,-2.1,GO:0051154,negative regulation of striated muscle cell differentiation,M1,1,0
+1,-2.6,GO:0032891,negative regulation of organic acid transport,M1,1,0
+1,-5.5,GO:0044093,positive regulation of molecular function,M1,1,0
+1,-2,R-HSA-168928,DDX58/IFIH1-mediated induction of interferon-alpha/beta,M1,1,0
+1,-3.6,GO:0002888,positive regulation of myeloid leukocyte mediated immunity,M1,1,0
+1,-4,R-HSA-2454202,Fc epsilon receptor (FCERI) signaling,M1,1,0
+1,-2.5,WP5049,Glycolysis in senescence,M1,1,0
+1,-3.3,GO:0051639,actin filament network formation,M1,1,0
+1,-2.7,GO:0019886,antigen processing and presentation of exogenous peptide antigen via MHC class II,M1,1,0
+1,-8.4,hsa05332,Graft-versus-host disease,M1,1,0
+1,-5.6,WP3926,ApoE and miR 146 in inflammation and atherosclerosis,M1,1,0
+1,-10,WP3929,Chemokine signaling,M1,1,0
+1,-2.6,GO:0048812,neuron projection morphogenesis,M1,1,0
+1,-2.1,hsa05100,Bacterial invasion of epithelial cells,M1,1,0
+1,-2.3,GO:0061245,establishment or maintenance of bipolar cell polarity,M1,1,0
+1,-2.6,GO:0042593,glucose homeostasis,M1,1,0
+1,-8.4,GO:0031341,regulation of cell killing,M1,1,0
+1,-2.3,WP5078,T cell modulation and desmoplasia in pancreatic cancer,M1,1,0
+1,-3.3,R-HSA-8873719,RAB geranylgeranylation,M1,1,0
+1,-3.5,GO:0002820,negative regulation of adaptive immune response,M1,1,0
+1,-2.5,GO:0002835,negative regulation of response to tumor cell,M1,1,0
+1,-6.6,GO:0009611,response to wounding,M1,1,0
+1,-2.2,GO:1904177,regulation of adipose tissue development,M1,1,0
+1,-4.8,GO:1901224,positive regulation of non-canonical NF-kappaB signal transduction,M1,1,0
+1,-5.8,GO:0051051,negative regulation of transport,M1,1,0
+1,-2.6,R-HSA-5619084,ABC transporter disorders,M1,1,0
+1,-2.3,GO:0150076,neuroinflammatory response,M1,1,0
+1,-2.5,R-HSA-9615710,Late endosomal microautophagy,M1,1,0
+1,-2.9,GO:0090199,regulation of release of cytochrome c from mitochondria,M1,1,0
+1,-2.3,GO:0036295,cellular response to increased oxygen levels,M1,1,0
+1,-2.4,GO:0032984,protein-containing complex disassembly,M1,1,0
+1,-2.6,GO:0045197,establishment or maintenance of epithelial cell apical/basal polarity,M1,1,0
+1,-4.9,R-HSA-5357801,Programmed Cell Death,M1,1,0
+1,-2.8,GO:0045859,regulation of protein kinase activity,M1,1,0
+1,-2.4,GO:0097194,execution phase of apoptosis,M1,1,0
+1,-6.6,hsa05167,Kaposi sarcoma-associated herpesvirus infection,M1,1,0
+1,-8.4,GO:0006886,intracellular protein transport,M1,1,0
+1,-2.9,GO:0003330,regulation of extracellular matrix constituent secretion,M1,1,0
+1,-3.4,R-HSA-9662851,Anti-inflammatory response favouring Leishmania parasite infection,M1,1,0
+1,-4.1,GO:0010508,positive regulation of autophagy,M1,1,0
+1,-3,GO:0007167,enzyme-linked receptor protein signaling pathway,M1,1,0
+1,-6.2,GO:0051046,regulation of secretion,M1,1,0
+1,-3.8,GO:0042176,regulation of protein catabolic process,M1,1,0
+1,-2.1,GO:0032964,collagen biosynthetic process,M1,1,0
+1,-3.3,GO:0048167,regulation of synaptic plasticity,M1,1,0
+1,-3,R-HSA-6807070,PTEN Regulation,M1,1,0
+1,-8.9,GO:0051250,negative regulation of lymphocyte activation,M1,1,0
+1,-3.3,WP4659,Gastrin signaling,M1,1,0
+1,-2.4,WP262,Ebstein Barr virus LMP1 signaling,M1,1,0
+1,-6.6,GO:0002700,regulation of production of molecular mediator of immune response,M1,1,0
+1,-2.7,hsa00030,Pentose phosphate pathway,M1,1,0
+1,-2.2,GO:0002753,cytoplasmic pattern recognition receptor signaling pathway,M1,1,0
+1,-7.1,GO:0050878,regulation of body fluid levels,M1,1,0
+1,-5.4,GO:0009792,embryo development ending in birth or egg hatching,M1,1,0
+1,-2.6,GO:0090207,regulation of triglyceride metabolic process,M1,1,0
+1,-13,GO:0019221,cytokine-mediated signaling pathway,M1,1,0
+1,-6,hsa04666,Fc gamma R-mediated phagocytosis,M1,1,0
+1,-2.4,hsa04620,Toll-like receptor signaling pathway,M1,1,0
+1,-3.1,GO:0044351,macropinocytosis,M1,1,0
+1,-2,GO:0031295,T cell costimulation,M1,1,0
+1,-19,GO:0002764,immune response-regulating signaling pathway,M1,1,0
+1,-3,GO:0031333,negative regulation of protein-containing complex assembly,M1,1,0
+1,-4,GO:0030595,leukocyte chemotaxis,M1,1,0
+1,-2.3,GO:0030888,regulation of B cell proliferation,M1,1,0
+1,-8.7,GO:0043254,regulation of protein-containing complex assembly,M1,1,0
+1,-2,R-HSA-8941858,Regulation of RUNX3 expression and activity,M1,1,0
+1,-4,CORUM:1379,GALNS-lysosomal hydrolase 1.27 MDa complex,M1,1,0
+1,-4.9,WP4871,Kisspeptin kisspeptin receptor system in the ovary,M1,1,0
+1,-3.5,GO:0048709,oligodendrocyte differentiation,M1,1,0
+1,-6.9,hsa05130,Pathogenic Escherichia coli infection,M1,1,0
+1,-3.3,GO:0002690,positive regulation of leukocyte chemotaxis,M1,1,0
+1,-5,R-HSA-168164,Toll Like Receptor 3 (TLR3) Cascade,M1,1,0
+1,-7.4,hsa04670,Leukocyte transendothelial migration,M1,1,0
+1,-2,GO:0046849,bone remodeling,M1,1,0
+1,-2.4,R-HSA-428157,Sphingolipid metabolism,M1,1,0
+1,-2.1,hsa04730,Long-term depression,M1,1,0
+1,-4.3,GO:0046634,regulation of alpha-beta T cell activation,M1,1,0
+1,-7.2,GO:0022604,regulation of cell morphogenesis,M1,1,0
+1,-2.4,GO:0051261,protein depolymerization,M1,1,0
+1,-3.7,WP185,Integrin mediated cell adhesion,M1,1,0
+1,-2.2,GO:0140052,cellular response to oxidised low-density lipoprotein particle stimulus,M1,1,0
+1,-2.3,M122,PID IL2 1PATHWAY,M1,1,0
+1,-3.4,GO:0048729,tissue morphogenesis,M1,1,0
+1,-11,hsa05152,Tuberculosis,M1,1,0
+1,-2.6,R-HSA-190872,Transport of connexons to the plasma membrane,M1,1,0
+1,-6.1,GO:0008154,actin polymerization or depolymerization,M1,1,0
+1,-2.9,WP4153,Degradation pathway of sphingolipids including diseases,M1,1,0
+1,-2.6,GO:0120163,negative regulation of cold-induced thermogenesis,M1,1,0
+1,-2.2,R-HSA-170834,Signaling by TGF-beta Receptor Complex,M1,1,0
+1,-2.3,R-HSA-9013408,RHOG GTPase cycle,M1,1,0
+1,-4.2,GO:0072659,protein localization to plasma membrane,M1,1,0
+1,-2.3,GO:0006633,fatty acid biosynthetic process,M1,1,0
+1,-2.5,R-HSA-1169091,Activation of NF-kappaB in B cells,M1,1,0
+1,-2.2,GO:0044090,positive regulation of vacuole organization,M1,1,0
+1,-2.9,M160,PID AVB3 INTEGRIN PATHWAY,M1,1,0
+1,-3.8,GO:0008333,endosome to lysosome transport,M1,1,0
+1,-3.5,R-HSA-9668328,Sealing of the nuclear envelope (NE) by ESCRT-III,M1,1,0
+1,-12,GO:0002274,myeloid leukocyte activation,M1,1,0
+1,-3.9,GO:0032757,positive regulation of interleukin-8 production,M1,1,0
+1,-2.4,GO:0006650,glycerophospholipid metabolic process,M1,1,0
+1,-2.9,GO:0044403,biological process involved in symbiotic interaction,M1,1,0
+1,-6.2,R-HSA-937061,TRIF (TICAM1)-mediated TLR4 signaling,M1,1,0
+1,-2.9,GO:2000319,regulation of T-helper 17 cell differentiation,M1,1,0
+1,-2.4,GO:0045766,positive regulation of angiogenesis,M1,1,0
+1,-3.5,GO:0016032,viral process,M1,1,0
+1,-2.2,M174,PID UPA UPAR PATHWAY,M1,1,0
+1,-4.9,GO:0140105,interleukin-10-mediated signaling pathway,M1,1,0
+1,-2.3,R-HSA-933542,TRAF6 mediated NF-kB activation,M1,1,0
+1,-3.2,R-HSA-9705462,Inactivation of CSF3 (G-CSF) signaling,M1,1,0
+1,-2.4,GO:0006869,lipid transport,M1,1,0
+1,-3.7,hsa04218,Cellular senescence,M1,1,0
+1,-2.5,R-HSA-198753,ERK/MAPK targets,M1,1,0
+1,-2.3,GO:0035088,establishment or maintenance of apical/basal cell polarity,M1,1,0
+1,-5.1,GO:0035821,modulation of process of another organism,M1,1,0
+1,-2,M125,PID IGF1 PATHWAY,M1,1,0
+1,-2.3,GO:0060324,face development,M1,1,0
+1,-4.2,GO:0042987,amyloid precursor protein catabolic process,M1,1,0
+1,-4.3,hsa05164,Influenza A,M1,1,0
+1,-5.2,GO:0050790,regulation of catalytic activity,M1,1,0
+1,-2,GO:0000209,protein polyubiquitination,M1,1,0
+1,-8,GO:0016236,macroautophagy,M1,1,0
+1,-3.8,R-HSA-6802957,Oncogenic MAPK signaling,M1,1,0

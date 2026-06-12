@@ -1,0 +1,16 @@
+_MEMBER_MyList,_LogP_MyList,GO,Description,_PATTERN_,_RANK_,CHILD_GO_MyList
+1,-18.53023812008253,GO:0002376,immune system process,M1,1,GO:0002764 immune response-regulating signaling pathway
+1,-18.41353720832943,GO:0032501,multicellular organismal process,M1,1,GO:0050865 regulation of cell activation
+1,-17.018345202153636,GO:0044419,biological process involved in interspecies interaction between organisms,M1,1,GO:0045088 regulation of innate immune response
+1,-16.165949343133594,GO:0050896,response to stimulus,M1,1,GO:0006954 inflammatory response
+1,-14.463485986200498,GO:0051179,localization,M1,1,GO:0006897 endocytosis
+1,-13.426071199016224,GO:0009987,cellular process,M1,1,GO:0006914 autophagy
+1,-12.525797690351467,GO:0050789,regulation of biological process,M1,1,GO:0022407 regulation of cell-cell adhesion
+1,-12.391665946878259,GO:0048519,negative regulation of biological process,M1,1,GO:0032102 negative regulation of response to external stimulus
+1,-11.976853357244067,GO:0048518,positive regulation of biological process,M1,1,GO:0032103 positive regulation of response to external stimulus
+1,-11.055188821684794,GO:0032502,developmental process,M1,1,GO:0030097 hemopoiesis
+1,-7.118836720279999,GO:0065007,biological regulation,M1,1,GO:0050878 regulation of body fluid levels
+1,-6.014666821973964,GO:0040011,locomotion,M1,1,GO:0002685 regulation of leukocyte migration
+1,-5.719816401684784,GO:0042592,homeostatic process,M1,1,GO:0048872 homeostasis of number of cells
+1,-4.066060800214792,GO:0016032,viral process,M1,1,GO:0045071 negative regulation of viral genome replication
+1,-3.5445159500539454,GO:0040007,growth,M1,1,GO:0040008 regulation of growth

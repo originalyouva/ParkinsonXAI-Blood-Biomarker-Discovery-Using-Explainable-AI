@@ -1,0 +1,12 @@
+MCODE App Results
+Date: 10-Jun-2026, 11:58:38 pm
+
+Parameters:
+   Network Scoring:
+      Include Loops: false  Degree Cutoff: 2
+   Cluster Finding:
+      Node Score Cutoff: 0.2  Haircut: true  Fluff: false  K-Core: 2  Max. Depth from Seed: 100
+
+Cluster	Score (Density*#Nodes)	Nodes	Edges	Node IDs
+1	4	4	6	KDM5D, PRKY, DDX3Y, RPS4Y1
+2	3	3	3	TGFB1, TLR4, MMP9

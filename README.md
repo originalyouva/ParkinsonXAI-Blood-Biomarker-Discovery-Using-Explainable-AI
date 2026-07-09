@@ -12,6 +12,26 @@
 
 ---
 
+# 📖 Published Article
+
+**Sanskar Badgujar**
+
+**Integrative Transcriptomic and Explainable AI Analysis Reveals Novel
+Peripheral Biomarkers of Parkinson's Disease**
+
+**Journal of Bioinformatics and Systems Biology**
+
+-   Year: 2026
+-   Volume: 9
+-   Issue: 3
+-   Pages: 96--107
+-   DOI: 10.26502/jbsb.5107114 (activation may lag temporarily)
+
+Published PDF:
+https://cdn.fortunejournals.com/articles/integrative-transcriptomic-and-explainable-ai-analysis-reveals-novel-peripheral-bioma-10012.pdf
+
+---
+
 ## Overview
 
 Parkinson's disease (PD) is a progressive neurodegenerative disorder characterized by the degeneration of dopaminergic neurons and the accumulation of α-synuclein pathology. Early diagnosis remains challenging, highlighting the need for reliable blood-based biomarkers.
@@ -321,10 +341,14 @@ Email: originalyouva@gmail.com
 # Citation
 
 ```bibtex
-@article{Integrative Transcriptomic and Explainable AI Analysis Reveals Novel Peripheral Biomarkers of Parkinson's Disease 2026,
-  author = {Sanskar Badgujar},
-  title = {Integrative Transcriptomic and Explainable AI Analysis Reveals Novel Peripheral Biomarkers of Parkinson's Disease},
-  year = {2026},
-  note = {Manuscript submitted}
+@article{Badgujar2026,
+  author={Sanskar Badgujar},
+  title={Integrative Transcriptomic and Explainable AI Analysis Reveals Novel Peripheral Biomarkers of Parkinson's Disease},
+  journal={Journal of Bioinformatics and Systems Biology},
+  year={2026},
+  volume={9},
+  number={3},
+  pages={96--107},
+  doi={10.26502/jbsb.5107114}
 }
 ```"# ParkinsonXAI-Blood-Biomarker-Discovery-Using-Explainable-AI" 
